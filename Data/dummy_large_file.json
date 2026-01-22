@@ -1,0 +1,29 @@
+{
+  "api_version": "1.2",
+  "metadata": {
+    "status": "success",
+    "record_count": 100000,
+    "empty_list": [],
+    "null_value": null
+  },
+  "results": [
+    {
+      "id": 1,
+      "name": "Object A",
+      "tags": [
+        "alpha",
+        "beta"
+      ],
+      "data_value": 12.34
+    },
+    {
+      "id": 2,
+      "name": "Object B",
+      "tags": [
+        "gamma",
+        "delta"
+      ],
+      "data_value": 56.78
+    }
+  ]
+}

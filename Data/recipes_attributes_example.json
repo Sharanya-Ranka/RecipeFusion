@@ -1,0 +1,945 @@
+[
+    {
+        "id": "in-001",
+        "title": "Butter Chicken (Murgh Makhani)",
+        "flavor_profile": [
+            "aromatic",
+            "creamy",
+            "savory",
+            "sweet"
+        ],
+        "texture": [
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "punjabi"
+        ],
+        "ingredients": [
+            "chicken",
+            "dairy",
+            "fats",
+            "spice",
+            "tomato sauce"
+        ]
+    },
+    {
+        "id": "in-002",
+        "title": "Masala Dosa",
+        "flavor_profile": [
+            "savory",
+            "sour",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "south indian"
+        ],
+        "ingredients": [
+            "grain",
+            "legumes",
+            "potatoes",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-003",
+        "title": "Hyderabadi Biryani",
+        "flavor_profile": [
+            "aromatic",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "hyderabadi"
+        ],
+        "ingredients": [
+            "aromatic",
+            "fermented",
+            "grain",
+            "meat",
+            "onions",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-004",
+        "title": "Dhokla",
+        "flavor_profile": [
+            "sour",
+            "spicy",
+            "sweet"
+        ],
+        "texture": [
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "gujarati"
+        ],
+        "ingredients": [
+            "acid",
+            "chili",
+            "gram flour",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-005",
+        "title": "Rogan Josh",
+        "flavor_profile": [
+            "aromatic",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "kashmiri"
+        ],
+        "ingredients": [
+            "chili",
+            "maval flower",
+            "meat",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-006",
+        "title": "Vada Pav",
+        "flavor_profile": [
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "maharashtrian"
+        ],
+        "ingredients": [
+            "aromatic",
+            "chili",
+            "grain",
+            "gram flour",
+            "potatoes"
+        ]
+    },
+    {
+        "id": "in-007",
+        "title": "Chole Bhature",
+        "flavor_profile": [
+            "savory",
+            "sour",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "punjabi"
+        ],
+        "ingredients": [
+            "fermented",
+            "grain",
+            "legumes",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-008",
+        "title": "Chingri Malai Curry",
+        "flavor_profile": [
+            "creamy",
+            "savory",
+            "sweet"
+        ],
+        "texture": [
+            "firm",
+            "smooth"
+        ],
+        "cuisine": [
+            "indian",
+            "bengali"
+        ],
+        "ingredients": [
+            "fats",
+            "nuts/coconut",
+            "seafood",
+            "spice",
+            "sweetener"
+        ]
+    },
+    {
+        "id": "in-009",
+        "title": "Litti Chokha",
+        "flavor_profile": [
+            "aromatic",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "bihari"
+        ],
+        "ingredients": [
+            "fats",
+            "legumes",
+            "spice",
+            "veg",
+            "whole wheat flour"
+        ]
+    },
+    {
+        "id": "in-010",
+        "title": "Palak Paneer",
+        "flavor_profile": [
+            "aromatic",
+            "savory"
+        ],
+        "texture": [
+            "firm",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "north indian"
+        ],
+        "ingredients": [
+            "aromatic",
+            "cheese",
+            "dairy",
+            "spice",
+            "veg"
+        ]
+    },
+    {
+        "id": "in-011",
+        "title": "Pani Puri",
+        "flavor_profile": [
+            "sour",
+            "spicy",
+            "sweet"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "street food"
+        ],
+        "ingredients": [
+            "acid",
+            "grain",
+            "legumes",
+            "potatoes",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-012",
+        "title": "Goan Fish Curry",
+        "flavor_profile": [
+            "creamy",
+            "sour",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth"
+        ],
+        "cuisine": [
+            "indian",
+            "goan"
+        ],
+        "ingredients": [
+            "acid",
+            "aromatic",
+            "chili",
+            "nuts/coconut",
+            "seafood"
+        ]
+    },
+    {
+        "id": "in-013",
+        "title": "Dal Baati Churma",
+        "flavor_profile": [
+            "nutty",
+            "savory",
+            "sweet"
+        ],
+        "texture": [
+            "crunchy"
+        ],
+        "cuisine": [
+            "indian",
+            "rajasthani"
+        ],
+        "ingredients": [
+            "cardamom",
+            "fats",
+            "grain",
+            "legumes",
+            "sweetener"
+        ]
+    },
+    {
+        "id": "in-014",
+        "title": "Appam with Vegetable Stew",
+        "flavor_profile": [
+            "aromatic",
+            "creamy",
+            "sweet"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "kerala"
+        ],
+        "ingredients": [
+            "grain",
+            "nuts/coconut",
+            "potatoes",
+            "spice",
+            "veg"
+        ]
+    },
+    {
+        "id": "in-015",
+        "title": "Poha",
+        "flavor_profile": [
+            "savory",
+            "sour",
+            "sweet"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "central indian"
+        ],
+        "ingredients": [
+            "acid",
+            "grain",
+            "nuts/coconut",
+            "onions",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-016",
+        "title": "Mishti Doi",
+        "flavor_profile": [
+            "sweet"
+        ],
+        "texture": [
+            "smooth"
+        ],
+        "cuisine": [
+            "indian",
+            "bengali"
+        ],
+        "ingredients": [
+            "dairy",
+            "fermented",
+            "sweetener"
+        ]
+    },
+    {
+        "id": "in-017",
+        "title": "Medu Vada",
+        "flavor_profile": [
+            "nutty",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "south indian"
+        ],
+        "ingredients": [
+            "aromatic",
+            "chili",
+            "legumes",
+            "spice"
+        ]
+    },
+    {
+        "id": "in-018",
+        "title": "Pav Bhaji",
+        "flavor_profile": [
+            "creamy",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "buttery",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "maharashtrian"
+        ],
+        "ingredients": [
+            "fats",
+            "grain",
+            "onions",
+            "spice",
+            "veg"
+        ]
+    },
+    {
+        "id": "in-019",
+        "title": "Malai Kofta",
+        "flavor_profile": [
+            "creamy",
+            "savory",
+            "sweet"
+        ],
+        "texture": [
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "mughlai"
+        ],
+        "ingredients": [
+            "cheese",
+            "nuts/coconut",
+            "potatoes",
+            "tomato sauce"
+        ]
+    },
+    {
+        "id": "in-020",
+        "title": "Chicken Chettinad",
+        "flavor_profile": [
+            "aromatic",
+            "spicy"
+        ],
+        "texture": [
+            "firm",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "indian",
+            "tamil"
+        ],
+        "ingredients": [
+            "chicken",
+            "nuts/coconut",
+            "spice"
+        ]
+    },
+    {
+        "id": "us-001",
+        "title": "Classic Cheeseburger",
+        "flavor_profile": [
+            "savory"
+        ],
+        "texture": [
+            "firm",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "fast food"
+        ],
+        "ingredients": [
+            "beef",
+            "cheese",
+            "grain",
+            "tomato sauce",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-002",
+        "title": "Buffalo Wings",
+        "flavor_profile": [
+            "savory",
+            "sour",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "new york"
+        ],
+        "ingredients": [
+            "cheese",
+            "chicken",
+            "fats",
+            "spice",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-003",
+        "title": "New England Clam Chowder",
+        "flavor_profile": [
+            "creamy",
+            "savory"
+        ],
+        "texture": [
+            "firm",
+            "smooth"
+        ],
+        "cuisine": [
+            "american",
+            "northeastern"
+        ],
+        "ingredients": [
+            "dairy",
+            "meat",
+            "onions",
+            "potatoes",
+            "seafood",
+            "spice"
+        ]
+    },
+    {
+        "id": "us-004",
+        "title": "Southern Fried Chicken",
+        "flavor_profile": [
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "southern"
+        ],
+        "ingredients": [
+            "chicken",
+            "fats",
+            "fermented",
+            "grain",
+            "spice"
+        ]
+    },
+    {
+        "id": "us-005",
+        "title": "Philly Cheesesteak",
+        "flavor_profile": [
+            "cheesy",
+            "savory"
+        ],
+        "texture": [
+            "firm",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "pennsylvania"
+        ],
+        "ingredients": [
+            "beef",
+            "cheese",
+            "grain",
+            "onions",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-006",
+        "title": "Texas BBQ Beef Brisket",
+        "flavor_profile": [
+            "aromatic",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "texan"
+        ],
+        "ingredients": [
+            "beef",
+            "spice"
+        ]
+    },
+    {
+        "id": "us-007",
+        "title": "Louisiana Gumbo",
+        "flavor_profile": [
+            "aromatic",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "cajun",
+            "creole"
+        ],
+        "ingredients": [
+            "meat",
+            "sauce",
+            "seafood",
+            "spice",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-008",
+        "title": "Macaroni and Cheese",
+        "flavor_profile": [
+            "aromatic",
+            "cheesy",
+            "savory"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "comfort food"
+        ],
+        "ingredients": [
+            "breadcrumbs",
+            "cheese",
+            "dairy",
+            "fats",
+            "grain"
+        ]
+    },
+    {
+        "id": "us-009",
+        "title": "Chicago Deep Dish Pizza",
+        "flavor_profile": [
+            "creamy",
+            "savory",
+            "sour"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "midwestern"
+        ],
+        "ingredients": [
+            "cheese",
+            "grain",
+            "italian sausage",
+            "tomato sauce"
+        ]
+    },
+    {
+        "id": "us-010",
+        "title": "Maine Lobster Roll",
+        "flavor_profile": [
+            "creamy",
+            "savory",
+            "sweet"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "northeastern"
+        ],
+        "ingredients": [
+            "acid",
+            "aromatic",
+            "grain",
+            "sauce",
+            "seafood"
+        ]
+    },
+    {
+        "id": "us-011",
+        "title": "Chili con Carne",
+        "flavor_profile": [
+            "aromatic",
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "smooth"
+        ],
+        "cuisine": [
+            "american",
+            "tex-mex"
+        ],
+        "ingredients": [
+            "beef",
+            "chili",
+            "legumes",
+            "spice",
+            "tomato sauce"
+        ]
+    },
+    {
+        "id": "us-012",
+        "title": "Apple Pie",
+        "flavor_profile": [
+            "sour",
+            "spicy",
+            "sweet"
+        ],
+        "texture": [
+            "crunchy",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "dessert"
+        ],
+        "ingredients": [
+            "butter pie crust",
+            "granny smith apples",
+            "spice",
+            "sweetener"
+        ]
+    },
+    {
+        "id": "us-013",
+        "title": "Shrimp and Grits",
+        "flavor_profile": [
+            "aromatic",
+            "creamy",
+            "savory"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "smooth"
+        ],
+        "cuisine": [
+            "american",
+            "lowcountry"
+        ],
+        "ingredients": [
+            "aromatic",
+            "cheese",
+            "grain",
+            "meat",
+            "seafood"
+        ]
+    },
+    {
+        "id": "us-014",
+        "title": "Reuben Sandwich",
+        "flavor_profile": [
+            "savory",
+            "sour"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "jewish-american"
+        ],
+        "ingredients": [
+            "cheese",
+            "fermented",
+            "grain",
+            "meat",
+            "sauce"
+        ]
+    },
+    {
+        "id": "us-015",
+        "title": "Tater Tot Hotdish",
+        "flavor_profile": [
+            "creamy",
+            "savory"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "midwestern"
+        ],
+        "ingredients": [
+            "beef",
+            "potatoes",
+            "sauce",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-016",
+        "title": "New York Cheesecake",
+        "flavor_profile": [
+            "savory",
+            "sour",
+            "sweet"
+        ],
+        "texture": [
+            "smooth"
+        ],
+        "cuisine": [
+            "american",
+            "new york"
+        ],
+        "ingredients": [
+            "cream cheese",
+            "dairy",
+            "eggs",
+            "grain",
+            "sweetener"
+        ]
+    },
+    {
+        "id": "us-017",
+        "title": "Cobb Salad",
+        "flavor_profile": [
+            "savory",
+            "sour"
+        ],
+        "texture": [
+            "crunchy",
+            "smooth"
+        ],
+        "cuisine": [
+            "american",
+            "californian"
+        ],
+        "ingredients": [
+            "cheese",
+            "chicken",
+            "eggs",
+            "meat",
+            "romaine lettuce",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-018",
+        "title": "Biscuits and Gravy",
+        "flavor_profile": [
+            "savory",
+            "spicy"
+        ],
+        "texture": [
+            "crunchy",
+            "firm",
+            "smooth"
+        ],
+        "cuisine": [
+            "american",
+            "southern"
+        ],
+        "ingredients": [
+            "dairy",
+            "grain",
+            "meat",
+            "spice"
+        ]
+    },
+    {
+        "id": "us-019",
+        "title": "Pot Roast",
+        "flavor_profile": [
+            "aromatic",
+            "savory"
+        ],
+        "texture": [
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "home style"
+        ],
+        "ingredients": [
+            "beef",
+            "onions",
+            "potatoes",
+            "sauce",
+            "spice",
+            "veg"
+        ]
+    },
+    {
+        "id": "us-020",
+        "title": "Eggs Benedict",
+        "flavor_profile": [
+            "savory",
+            "sour"
+        ],
+        "texture": [
+            "firm",
+            "smooth",
+            "soft"
+        ],
+        "cuisine": [
+            "american",
+            "breakfast"
+        ],
+        "ingredients": [
+            "eggs",
+            "grain",
+            "meat",
+            "sauce"
+        ]
+    }
+]

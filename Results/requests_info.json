@@ -1,0 +1,16 @@
+[
+    {
+        "cuisine1": "Indian",
+        "cuisine2": "Italian",
+        "inference_id": "3dffc841-068f-453e-9701-4ea7bd805e8a",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/cee96c55-3e8f-4adf-8e36-7cd9b4b37829.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/15cf88d9-9efe-493b-a152-d240e928006d.json"
+    },
+    {
+        "cuisine1": "Japanese",
+        "cuisine2": "Mexican",
+        "inference_id": "59ac5d88-643d-4b36-9934-ab5cf6007f5d",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/890d0ceb-095a-433d-9d20-42014747bbb4.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/ccd790d0-1d9a-4aaa-a872-9631f4c20ab3.json"
+    }
+]

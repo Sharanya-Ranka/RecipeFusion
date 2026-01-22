@@ -1,0 +1,818 @@
+[
+    {
+        "cuisine": "American",
+        "geography": [
+            "North America",
+            "United States"
+        ],
+        "major_dishes": [
+            "Hamburger",
+            "Apple Pie",
+            "Macaroni and Cheese",
+            "Fried Chicken",
+            "Clam Chowder",
+            "Gumbo",
+            "Jambalaya",
+            "Pulled Pork Sandwich",
+            "Ribs (BBQ)",
+            "Buffalo Wings",
+            "Philly Cheesesteak",
+            "Reuben Sandwich",
+            "Cobb Salad",
+            "Biscuits and Gravy",
+            "Meatloaf",
+            "Hot Dog",
+            "Cornbread",
+            "Key Lime Pie",
+            "S'mores",
+            "Lobster Roll",
+            "Grits",
+            "Pot Roast",
+            "Fajitas (Tex-Mex)",
+            "Chili con Carne",
+            "Eggs Benedict",
+            "Chocolate Chip Cookies"
+        ],
+        "flavor_profile": "Extremely diverse due to regionality; often characterizes a balance of sweet, salty, and savory. Heavy reliance on dairy (cheese/butter), wheat, and beef. High usage of grilling, frying, and slow-cooking (BBQ) techniques."
+    },
+    {
+        "cuisine": "Mexican",
+        "geography": [
+            "North America",
+            "Latin America",
+            "Mexico"
+        ],
+        "major_dishes": [
+            "Tacos al Pastor",
+            "Mole Poblano",
+            "Chiles en Nogada",
+            "Tamales",
+            "Pozole",
+            "Enchiladas",
+            "Guacamole",
+            "Ceviche (Mexican style)",
+            "Carnitas",
+            "Barbacoa",
+            "Quesadillas",
+            "Sopa de Tortilla",
+            "Chilaquiles",
+            "Tostadas",
+            "Elote",
+            "Menudo",
+            "Birria",
+            "Cochinita Pibil",
+            "Flan",
+            "Churros",
+            "Huevos Rancheros",
+            "Pico de Gallo"
+        ],
+        "flavor_profile": "Vibrant, acidic, and spicy. Built on the 'Holy Trinity' of corn, beans, and chilies. Heavy use of fresh herbs (cilantro), lime, tomato, and cumin. Complex sauces (moles) involving nuts, seeds, and chocolate."
+    },
+    {
+        "cuisine": "Brazilian",
+        "geography": [
+            "South America",
+            "Brazil"
+        ],
+        "major_dishes": [
+            "Feijoada",
+            "Picanha (Churrasco)",
+            "Pão de Queijo",
+            "Moqueca",
+            "Acarajé",
+            "Brigadeiro",
+            "Coxinha",
+            "Farofa",
+            "Vatapá",
+            "Pastel",
+            "Tacacá",
+            "Baião de Dois",
+            "Bobó de Camarão",
+            "Quindim",
+            "Bolo de Rolo",
+            "Cachaça (Caipirinha)",
+            "Salpicão"
+        ],
+        "flavor_profile": "Regionally divided: Southern BBQ uses coarse salt and charcoal; Northeastern cuisine uses heavy palm oil (dendê), coconut milk, and seafood. Heavy reliance on cassava (manioc) flour and tropical fruits."
+    },
+    {
+        "cuisine": "Peruvian",
+        "geography": [
+            "South America",
+            "Andean",
+            "Peru"
+        ],
+        "major_dishes": [
+            "Ceviche",
+            "Lomo Saltado",
+            "Ají de Gallina",
+            "Cuy Chactado",
+            "Anticuchos",
+            "Rocoto Relleno",
+            "Causa Rellena",
+            "Papa a la Huancaina",
+            "Tiradito",
+            "Pollo a la Brasa",
+            "Chupe de Camarones",
+            "Arroz con Pato",
+            "Carapulcra",
+            "Mazamorra Morada",
+            "Picarones"
+        ],
+        "flavor_profile": "World-class fusion. Combines indigenous Andean ingredients (potatoes, corn, quinoa, chili peppers like Ají Amarillo) with techniques from Chinese (Chifa) and Japanese (Nikkei) immigrants. Acidic, spicy, and fresh."
+    },
+    {
+        "cuisine": "Italian",
+        "geography": [
+            "Europe",
+            "Mediterranean",
+            "Italy"
+        ],
+        "major_dishes": [
+            "Pizza Margherita",
+            "Lasagna",
+            "Spaghetti Carbonara",
+            "Risotto alla Milanese",
+            "Ossobuco",
+            "Tiramisu",
+            "Gelato",
+            "Ravioli",
+            "Pesto Genovese",
+            "Focaccia",
+            "Arancini",
+            "Bistecca alla Fiorentina",
+            "Caprese Salad",
+            "Gnocchi",
+            "Polenta",
+            "Tortellini",
+            "Minestrone",
+            "Parmigiana di Melanzane",
+            "Bruschetta",
+            "Cacio e Pepe",
+            "Prosciutto di Parma"
+        ],
+        "flavor_profile": "Ingredient-focused simplicity. High quality olive oil, wheat (pasta/bread), tomatoes, basil, garlic, and regional cheeses (Parmesan, Mozzarella). Divided between Northern (butter/cream/rice) and Southern (olive oil/tomato/pasta)."
+    },
+    {
+        "cuisine": "French",
+        "geography": [
+            "Europe",
+            "Western Europe",
+            "France"
+        ],
+        "major_dishes": [
+            "Coq au Vin",
+            "Boeuf Bourguignon",
+            "Croissant",
+            "Baguette",
+            "Ratatouille",
+            "Soupe à l'Oignon",
+            "Escargots de Bourgogne",
+            "Bouillabaisse",
+            "Quiche Lorraine",
+            "Cassoulet",
+            "Steak Frites",
+            "Confit de Canard",
+            "Salade Niçoise",
+            "Crème Brûlée",
+            "Pot-au-Feu",
+            "Macarons",
+            "Éclair",
+            "Soufflé",
+            "Foie Gras",
+            "Tarte Tatin"
+        ],
+        "flavor_profile": "Technical and rich. Foundations in the 'Mother Sauces'. Heavy use of butter, cream, wine, and herbs (Herbes de Provence). Emphasis on texture, presentation, and pastry techniques."
+    },
+    {
+        "cuisine": "Spanish",
+        "geography": [
+            "Europe",
+            "Mediterranean",
+            "Spain"
+        ],
+        "major_dishes": [
+            "Paella Valenciana",
+            "Jamón Ibérico",
+            "Tortilla Española",
+            "Gazpacho",
+            "Patatas Bravas",
+            "Gambas al Ajillo",
+            "Churros con Chocolate",
+            "Croquetas",
+            "Pulpo a la Gallega",
+            "Fabada Asturiana",
+            "Pisto",
+            "Escalivada",
+            "Crema Catalana",
+            "Bocadillo de Calamares",
+            "Albondigas",
+            "Salmorejo"
+        ],
+        "flavor_profile": "Mediterranean base with distinct use of smoked paprika (pimentón) and saffron. Tapas culture (small plates) defines eating style. Heavy focus on cured pork, seafood, olive oil, and garlic."
+    },
+    {
+        "cuisine": "Greek",
+        "geography": [
+            "Europe",
+            "Mediterranean",
+            "Greece"
+        ],
+        "major_dishes": [
+            "Moussaka",
+            "Souvlaki",
+            "Gyros",
+            "Spanakopita",
+            "Tzatziki",
+            "Dolmades",
+            "Greek Salad (Horiatiki)",
+            "Feta Cheese",
+            "Baklava",
+            "Pastitsio",
+            "Kleftiko",
+            "Saganaki",
+            "Loukoumades",
+            "Fasolada",
+            "Gemista",
+            "Keftedes"
+        ],
+        "flavor_profile": "Fresh and simple. Extensive use of lemon juice, olive oil, oregano, and garlic. Grilled meats (lamb/pork), fresh vegetables, and yogurt/cheese are staples."
+    },
+    {
+        "cuisine": "Chinese",
+        "geography": [
+            "Asia",
+            "East Asia",
+            "China"
+        ],
+        "major_dishes": [
+            "Peking Duck",
+            "Kung Pao Chicken",
+            "Mapo Tofu",
+            "Dim Sum (Har Gow, Siu Mai)",
+            "Char Siu",
+            "Hot Pot",
+            "Dumplings (Jiaozi)",
+            "Spring Rolls",
+            "Sweet and Sour Pork",
+            "Fried Rice",
+            "Chow Mein",
+            "Wonton Soup",
+            "Xiao Long Bao (Soup Dumplings)",
+            "General Tso's Chicken (American-Chinese staple)",
+            "Hainanese Chicken Rice",
+            "Zha Jiang Mian",
+            "Biang Biang Noodles",
+            "Mooncakes",
+            "Scallion Pancakes",
+            "Congee"
+        ],
+        "flavor_profile": "Incredibly varied by region (Salty North, Sweet South, Spicy West, Sour East). Unifying elements include soy sauce, ginger, scallions, garlic, and wok stir-frying (Wok Hei). Balance of texture is crucial."
+    },
+    {
+        "cuisine": "Japanese",
+        "geography": [
+            "Asia",
+            "East Asia",
+            "Japan"
+        ],
+        "major_dishes": [
+            "Sushi",
+            "Sashimi",
+            "Ramen",
+            "Tempura",
+            "Udon",
+            "Soba",
+            "Miso Soup",
+            "Yakitori",
+            "Tonkatsu",
+            "Okonomiyaki",
+            "Takoyaki",
+            "Sukiyaki",
+            "Shabu-Shabu",
+            "Gyoza",
+            "Onigiri",
+            "Matcha Sweets",
+            "Unagi no Kabayaki",
+            "Kaiseki Ryori",
+            "Donburi",
+            "Natto"
+        ],
+        "flavor_profile": "Emphasis on Umami (Dashi broth made from kelp and bonito). Focus on seasonality and purity of ingredients. Less reliance on heavy spices; favors soy sauce, mirin, sake, and miso. Textural appreciation (e.g., slime/sticky textures)."
+    },
+    {
+        "cuisine": "Indian",
+        "geography": [
+            "Asia",
+            "South Asia",
+            "India"
+        ],
+        "major_dishes": [
+            "Butter Chicken (Murgh Makhani)",
+            "Chicken Tikka Masala",
+            "Biryani",
+            "Palak Paneer",
+            "Chole Bhature",
+            "Dosa",
+            "Samosa",
+            "Naan",
+            "Tandoori Chicken",
+            "Rogan Josh",
+            "Dal Makhani",
+            "Vada Pav",
+            "Idli",
+            "Sambar",
+            "Pav Bhaji",
+            "Pani Puri",
+            "Gulab Jamun",
+            "Barfi",
+            "Aloo Gobi",
+            "Vindaloo",
+            "Korma"
+        ],
+        "flavor_profile": "Mastery of spice blending (Masalas). North uses dairy (ghee/yogurt) and wheat breads; South uses coconut, tamarind, and rice. Complex layering of flavors: cumin, coriander, turmeric, cardamom, and chilies."
+    },
+    {
+        "cuisine": "Thai",
+        "geography": [
+            "Asia",
+            "Southeast Asia",
+            "Thailand"
+        ],
+        "major_dishes": [
+            "Pad Thai",
+            "Tom Yum Goong",
+            "Green Curry (Gaeng Keow Wan)",
+            "Som Tum (Papaya Salad)",
+            "Massaman Curry",
+            "Pad Kra Pao",
+            "Tom Kha Gai",
+            "Panang Curry",
+            "Khao Soi",
+            "Mango Sticky Rice",
+            "Larb",
+            "Satay",
+            "Fried Rice (Khao Pad)",
+            "Spring Rolls",
+            "Fish Cakes (Tod Mun Pla)"
+        ],
+        "flavor_profile": "Intricate balance of five flavors: Spicy, Sour, Sweet, Salty, and Bitter. Heavily aromatic with lemongrass, galangal, kaffir lime leaves, fish sauce, chilies, and coconut milk."
+    },
+    {
+        "cuisine": "Vietnamese",
+        "geography": [
+            "Asia",
+            "Southeast Asia",
+            "Vietnam"
+        ],
+        "major_dishes": [
+            "Pho (Beef/Chicken Noodle Soup)",
+            "Banh Mi",
+            "Goi Cuon (Fresh Spring Rolls)",
+            "Bun Cha",
+            "Banh Xeo",
+            "Com Tam (Broken Rice)",
+            "Ca Kho To (Caramelized Fish)",
+            "Bun Bo Hue",
+            "Cha Gio (Fried Spring Rolls)",
+            "Mi Quang",
+            "Che (Sweet Soup)",
+            "Egg Coffee"
+        ],
+        "flavor_profile": "Fresh, light, and herbaceous. Heavy use of fresh herbs (mint, basil, cilantro) raw, dipped in Nuoc Cham (fish sauce based dip). French influence seen in breads and broths. Contrast of temperatures and textures."
+    },
+    {
+        "cuisine": "Lebanese",
+        "geography": [
+            "Middle East",
+            "Levant",
+            "Lebanon"
+        ],
+        "major_dishes": [
+            "Hummus",
+            "Tabbouleh",
+            "Baba Ghanoush",
+            "Kibbeh",
+            "Falafel",
+            "Shawarma",
+            "Fattoush",
+            "Manakish",
+            "Kafta",
+            "Warak Enab (Stuffed Grape Leaves)",
+            "Baklava",
+            "Labneh",
+            "Shish Taouk",
+            "Mujadara",
+            "Knafeh"
+        ],
+        "flavor_profile": "The quintessential 'Mezze' cuisine. Focus on olive oil, lemon, garlic, and fresh herbs (parsley, mint). Spices like za'atar and sumac are dominant. Heavy use of legumes (chickpeas) and grilling."
+    },
+    {
+        "cuisine": "Moroccan",
+        "geography": [
+            "Africa",
+            "North Africa",
+            "Morocco"
+        ],
+        "major_dishes": [
+            "Tagine (Lamb/Chicken)",
+            "Couscous",
+            "Harira",
+            "Pastilla (Bastilla)",
+            "Zaalouk",
+            "Chermoula",
+            "Rfisa",
+            "Mint Tea",
+            "Chebakia",
+            "Kefta Tagine",
+            "Mechoui"
+        ],
+        "flavor_profile": "Sweet and savory combinations. Uses dried fruits (apricots, prunes, raisins) in meat dishes. Complex spice blends (Ras el Hanout) including cinnamon, cumin, turmeric, and ginger. Preserved lemons and olives add acidity."
+    },
+    {
+        "cuisine": "Ethiopian",
+        "geography": [
+            "Africa",
+            "East Africa",
+            "Ethiopia"
+        ],
+        "major_dishes": [
+            "Doro Wat",
+            "Injera",
+            "Shiro",
+            "Kitfo",
+            "Tibs",
+            "Misir Wat",
+            "Gomen",
+            "Firfir",
+            "Key Wat",
+            "Coffee (Bunna)"
+        ],
+        "flavor_profile": "Centered around Injera (sour, fermented teff flatbread) used as a utensil. Spicy heat comes from Berbere spice blend. Rich, slow-cooked stews (Wats). Niter Kibbeh (spiced clarified butter) provides a distinct richness."
+    },
+    {
+        "cuisine": "West African",
+        "geography": [
+            "Africa",
+            "West Africa",
+            "Nigeria / Ghana"
+        ],
+        "major_dishes": [
+            "Jollof Rice",
+            "Fufu",
+            "Egusi Soup",
+            "Suya (Spicy Skewers)",
+            "Waakye",
+            "Pounded Yam",
+            "Pepper Soup",
+            "Red Red (Bean Stew)",
+            "Banku with Tilapia",
+            "Moi Moi",
+            "Efo Riro",
+            "Banga Soup",
+            "Groundnut Soup",
+            "Kelewele",
+            "Chin Chin",
+            "Puff Puff",
+            "Akara",
+            "Tuo Zaafi",
+            "Okra Soup",
+            "Eba",
+            "Zobo Drink",
+            "Chapman"
+        ],
+        "flavor_profile": "Bold, spicy, and savory. Characterized by a heavy use of root vegetables (yams, cassava, plantains) and rich soups/stews thickened with seeds or nuts. Distinctive heat from scotch bonnet peppers and umami from fermented locust bean (Iru/Dawadawa) and smoked fish."
+    },
+    {
+        "cuisine": "Turkish",
+        "geography": [
+            "Middle East / Europe",
+            "Anatolia",
+            "Turkey"
+        ],
+        "major_dishes": [
+            "Adana Kebab",
+            "Iskender Kebab",
+            "Baklava",
+            "Lahmacun",
+            "Pide",
+            "Dolma",
+            "Manti (Dumplings)",
+            "Menemen",
+            "Börek",
+            "Köfte",
+            "Mercimek Çorbası (Lentil Soup)",
+            "Imam Bayildi",
+            "Künefe",
+            "Simit",
+            "Lokum (Turkish Delight)",
+            "Cacık",
+            "Kumpir",
+            "Hünkar Beğendi",
+            "Sarma",
+            "Ayran"
+        ],
+        "flavor_profile": "A bridge between Mediterranean and Middle Eastern flavors. Famous for yogurt-based sauces, eggplant, lamb, and nuts (pistachios/walnuts). Spicing is aromatic but generally milder than South Asian food, focusing on sumac, mint, and Aleppo pepper."
+    },
+    {
+        "cuisine": "Persian",
+        "geography": [
+            "Middle East",
+            "Iran"
+        ],
+        "major_dishes": [
+            "Ghormeh Sabzi (Herb Stew)",
+            "Kebab Koobideh",
+            "Fesenjan (Pomegranate Walnut Stew)",
+            "Tahdig (Crispy Rice)",
+            "Zereshk Polo (Barberry Rice)",
+            "Gheimeh",
+            "Ash Reshteh (Noodle Soup)",
+            "Joojeh Kabab",
+            "Mirza Ghassemi",
+            "Kashk-e Bademjan",
+            "Sholeh Zard",
+            "Baghali Polo",
+            "Abgoosht",
+            "Tahchin",
+            "Faludeh",
+            "Doogh"
+        ],
+        "flavor_profile": "Sophisticated sour and floral notes. Heavy use of saffron, dried limes, barberries, and pomegranate molasses. Fresh herbs are used in massive quantities (often eaten plain as 'Sabzi Khordan'). Rice is the centerpiece and is steamed to perfection."
+    },
+    {
+        "cuisine": "Eastern European",
+        "geography": [
+            "Europe",
+            "Eastern Europe",
+            "Poland / Russia / Ukraine"
+        ],
+        "major_dishes": [
+            "Pierogi / Varenyky",
+            "Borscht",
+            "Pelmeni",
+            "Golabki / Holubtsi (Cabbage Rolls)",
+            "Chicken Kiev",
+            "Bigos (Hunter's Stew)",
+            "Blini",
+            "Pirozhki",
+            "Shashlyk",
+            "Olivier Salad",
+            "Solyanka",
+            "Draniki (Potato Pancakes)",
+            "Syrniki",
+            "Kholodets",
+            "Kotlet Schabowy",
+            "Okroshka",
+            "Zhurek (Sour Rye Soup)",
+            "Kvass"
+        ],
+        "flavor_profile": "Hearty, warming comfort food designed for cold climates. Heavy reliance on root vegetables (beets, potatoes), cabbage, pork, and preserved foods (pickles, sauerkraut). Sour cream (Smetana) and dill are the defining garnish and herb."
+    },
+    {
+        "cuisine": "British",
+        "geography": [
+            "Europe",
+            "Western Europe",
+            "United Kingdom"
+        ],
+        "major_dishes": [
+            "Fish and Chips",
+            "Sunday Roast (with Yorkshire Pudding)",
+            "Shepherd's Pie",
+            "Full English Breakfast",
+            "Beef Wellington",
+            "Chicken Tikka Masala (National Dish)",
+            "Cornish Pasty",
+            "Bangers and Mash",
+            "Toad in the Hole",
+            "Steak and Kidney Pie",
+            "Scotch Egg",
+            "Haggis",
+            "Black Pudding",
+            "Victoria Sponge",
+            "Sticky Toffee Pudding",
+            "Scones with Clotted Cream",
+            "Crumpets",
+            "Eton Mess",
+            "Welsh Rarebit"
+        ],
+        "flavor_profile": "Hearty and substantial. Focuses on high-quality roasted meats, root vegetables, and savory puddings/pies. Condiments like mustard, horseradish, and malt vinegar are essential. Famous for a strong baking tradition (cakes, scones, pies)."
+    },
+    {
+        "cuisine": "German",
+        "geography": [
+            "Europe",
+            "Central Europe",
+            "Germany"
+        ],
+        "major_dishes": [
+            "Schnitzel",
+            "Bratwurst",
+            "Currywurst",
+            "Sauerkraut",
+            "Kartoffelsalat (Potato Salad)",
+            "Spätzle",
+            "Sauerbraten",
+            "Pretzel (Brezel)",
+            "Rouladen",
+            "Kartoffelpuffer",
+            "Weisswurst",
+            "Maultaschen",
+            "Haxen (Pork Knuckle)",
+            "Leberkäse",
+            "Schwarzwälder Kirschtorte (Black Forest Cake)",
+            "Stollen",
+            "Apfelstrudel"
+        ],
+        "flavor_profile": "Meat and potatoes centric. Renowned for pork products (hundreds of sausage varieties), fermented cabbage, and dark breads (rye/pumpernickel). Mustard and horseradish provide heat. Rich, savory gravies and beer are staples."
+    },
+    {
+        "cuisine": "Pakistani",
+        "geography": [
+            "Asia",
+            "South Asia",
+            "Pakistan"
+        ],
+        "major_dishes": [
+            "Biryani (Sindhi style)",
+            "Nihari",
+            "Haleem",
+            "Chicken Karahi",
+            "Seekh Kebab",
+            "Chapli Kebab",
+            "Sajji",
+            "Paya",
+            "Halwa Puri",
+            "Charsi Tikka",
+            "Mutton Korma",
+            "Saag",
+            "Zarda",
+            "Gulab Jamun",
+            "Lassi",
+            "Naan / Roti"
+        ],
+        "flavor_profile": "Similar to North Indian but significantly more meat-focused (beef/mutton). Spicing is intense and aromatic, with heavy use of ghee and oil. Tends to be richer and spicier than Indian counterparts, with a strong BBQ (tandoor) tradition."
+    },
+    {
+        "cuisine": "Filipino",
+        "geography": [
+            "Asia",
+            "Southeast Asia",
+            "Philippines"
+        ],
+        "major_dishes": [
+            "Chicken/Pork Adobo",
+            "Sinigang",
+            "Lechon (Roasted Pig)",
+            "Kare-Kare",
+            "Sisig",
+            "Pancit (Canton/Bihon)",
+            "Lumpia (Shanghai/Sariwa)",
+            "Halo-Halo",
+            "Balut",
+            "Dinuguan",
+            "Longganisa",
+            "Beef Tapa",
+            "Champorado",
+            "Bistek Tagalog",
+            "Kaldereta",
+            "Tinola",
+            "Bibingka",
+            "Ensaymada",
+            "Kinilaw"
+        ],
+        "flavor_profile": "A balance of 'Salty, Sour, and Sweet'. Unlike neighbors, distinct lack of heavy spice/heat. Vinegar (cane/coconut) and calamansi (citrus) provide acidity. Heavy Spanish influence mixed with indigenous ingredients like ube (purple yam) and coconut."
+    },
+    {
+        "cuisine": "Indonesian / Malaysian",
+        "geography": [
+            "Asia",
+            "Southeast Asia",
+            "Indonesia / Malaysia"
+        ],
+        "major_dishes": [
+            "Nasi Goreng",
+            "Beef Rendang",
+            "Satay",
+            "Laksa",
+            "Nasi Lemak",
+            "Gado-Gado",
+            "Sambal",
+            "Bakso",
+            "Char Kway Teow",
+            "Hainanese Chicken Rice",
+            "Roti Canai",
+            "Martabak",
+            "Soto Ayam",
+            "Mee Goreng",
+            "Cendol",
+            "Otak-Otak",
+            "Ais Kacang"
+        ],
+        "flavor_profile": "Intense, complex spice pastes (Rempah). Heavy use of coconut milk, peanuts, shrimp paste (Belacan), and chilies. The flavor spectrum is often rich, creamy, and spicy simultaneously. 'Sambal' is a ubiquitous condiment."
+    },
+    {
+        "cuisine": "Korean",
+        "geography": [
+            "Asia",
+            "East Asia",
+            "Korea"
+        ],
+        "major_dishes": [
+            "Kimchi",
+            "Bibimbap",
+            "Bulgogi",
+            "Korean Fried Chicken",
+            "Tteokbokki",
+            "Japchae",
+            "Samgyeopsal (BBQ Pork Belly)",
+            "Kimchi Jjigae",
+            "Sundubu Jjigae",
+            "Haemul Pajeon",
+            "Gimbap",
+            "Mandu",
+            "Naengmyeon",
+            "Dakgalbi",
+            "Bossam",
+            "Galbi",
+            "Bingsu"
+        ],
+        "flavor_profile": "Bold, pungent, and spicy. Defined by fermentation (Kimchi, Doenjang, Gochujang). Garlic, sesame oil, and chili powder (Gochugaru) are fundamental. Meals are communal with many side dishes (Banchan)."
+    },
+    {
+        "cuisine": "Jamaican",
+        "geography": [
+            "North America",
+            "Caribbean",
+            "Jamaica"
+        ],
+        "major_dishes": [
+            "Jerk Chicken / Pork",
+            "Ackee and Saltfish",
+            "Curry Goat",
+            "Rice and Peas",
+            "Jamaican Patties",
+            "Oxtail Stew",
+            "Escovitch Fish",
+            "Callaloo",
+            "Bammy",
+            "Festival",
+            "Mannish Water",
+            "Pepper Pot Soup",
+            "Brown Stew Chicken",
+            "Rum Cake",
+            "Sorrel Drink"
+        ],
+        "flavor_profile": "Sweet heat. Famous for 'Jerk' seasoning (allspice/pimento and scotch bonnet peppers). Coconut milk is used in savory rice and stews. Heavy use of fresh thyme, scallions, and ginger."
+    },
+    {
+        "cuisine": "Argentinian",
+        "geography": [
+            "South America",
+            "Argentina"
+        ],
+        "major_dishes": [
+            "Asado (BBQ)",
+            "Empanadas (Beef/Humita)",
+            "Choripán",
+            "Provoleta",
+            "Milanesa",
+            "Chimichurri",
+            "Locro",
+            "Matambre",
+            "Humita",
+            "Dulce de Leche",
+            "Alfajores",
+            "Flan Mixto",
+            "Fugazzeta (Pizza)",
+            "Yerba Mate"
+        ],
+        "flavor_profile": "Meat-centric with strong Italian influences. The 'Asado' (social BBQ) is central, featuring high-quality beef cooked simply with salt. Italian migration brought pizza, pasta, and milanesa. Sweets are dominated by Dulce de Leche."
+    },
+    {
+        "cuisine": "Canadian",
+        "geography": [
+            "North America",
+            "Canada"
+        ],
+        "major_dishes": [
+            "Poutine",
+            "Butter Tarts",
+            "Nanaimo Bars",
+            "Tourtière",
+            "Montreal Smoked Meat",
+            "Peameal Bacon",
+            "Bannock",
+            "Split Pea Soup",
+            "Caesar Cocktail",
+            "BeaverTails",
+            "Saskatoon Berry Pie",
+            "Maple Taffy",
+            "Halifax Donair",
+            "Ketchup Chips",
+            "Montreal Bagels"
+        ],
+        "flavor_profile": "A mix of Indigenous roots, British/French heritage, and modern multiculturalism. Famous for maple syrup, hearty game meats, and comfort foods designed for cold winters. Regional specialties (Quebecois, Maritime) vary heavily."
+    }
+]

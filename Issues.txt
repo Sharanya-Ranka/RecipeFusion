@@ -1,0 +1,12 @@
+Some ingredients are extremely frequent in the dataset. Whatever I ask, these always come out on top
+('spices, ginger, ground', 0.9999474287033081),
+ ('sugars, granulated', 0.9938643574714661),
+ ('water, bottled, generic', 0.9873684048652649),
+
+Training too much pushes ingredients to prob=1 or 0 (no good fusion visible)
+
+
+
+BakingDish = Put(Salmon)
+How do you write this better?
+ 

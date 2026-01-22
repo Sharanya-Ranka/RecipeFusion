@@ -1,0 +1,2010 @@
+[
+  {
+    "title": "Hamburger",
+    "cuisine": "American"
+  },
+  {
+    "title": "Apple Pie",
+    "cuisine": "American"
+  },
+  {
+    "title": "Macaroni and Cheese",
+    "cuisine": "American"
+  },
+  {
+    "title": "Fried Chicken",
+    "cuisine": "American"
+  },
+  {
+    "title": "Clam Chowder",
+    "cuisine": "American"
+  },
+  {
+    "title": "Gumbo",
+    "cuisine": "American"
+  },
+  {
+    "title": "Jambalaya",
+    "cuisine": "American"
+  },
+  {
+    "title": "Pulled Pork Sandwich",
+    "cuisine": "American"
+  },
+  {
+    "title": "Ribs (BBQ)",
+    "cuisine": "American"
+  },
+  {
+    "title": "Buffalo Wings",
+    "cuisine": "American"
+  },
+  {
+    "title": "Philly Cheesesteak",
+    "cuisine": "American"
+  },
+  {
+    "title": "Reuben Sandwich",
+    "cuisine": "American"
+  },
+  {
+    "title": "Cobb Salad",
+    "cuisine": "American"
+  },
+  {
+    "title": "Biscuits and Gravy",
+    "cuisine": "American"
+  },
+  {
+    "title": "Meatloaf",
+    "cuisine": "American"
+  },
+  {
+    "title": "Hot Dog",
+    "cuisine": "American"
+  },
+  {
+    "title": "Cornbread",
+    "cuisine": "American"
+  },
+  {
+    "title": "Key Lime Pie",
+    "cuisine": "American"
+  },
+  {
+    "title": "S'mores",
+    "cuisine": "American"
+  },
+  {
+    "title": "Lobster Roll",
+    "cuisine": "American"
+  },
+  {
+    "title": "Grits",
+    "cuisine": "American"
+  },
+  {
+    "title": "Pot Roast",
+    "cuisine": "American"
+  },
+  {
+    "title": "Fajitas (Tex-Mex)",
+    "cuisine": "American"
+  },
+  {
+    "title": "Chili con Carne",
+    "cuisine": "American"
+  },
+  {
+    "title": "Eggs Benedict",
+    "cuisine": "American"
+  },
+  {
+    "title": "Chocolate Chip Cookies",
+    "cuisine": "American"
+  },
+  {
+    "title": "Tacos al Pastor",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Mole Poblano",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Chiles en Nogada",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Tamales",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Pozole",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Enchiladas",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Guacamole",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Ceviche (Mexican style)",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Carnitas",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Barbacoa",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Quesadillas",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Sopa de Tortilla",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Chilaquiles",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Tostadas",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Elote",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Menudo",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Birria",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Cochinita Pibil",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Flan",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Churros",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Huevos Rancheros",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Pico de Gallo",
+    "cuisine": "Mexican"
+  },
+  {
+    "title": "Feijoada",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Picanha (Churrasco)",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "P\u00c3\u00a3o de Queijo",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Moqueca",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Acaraj\u00c3\u00a9",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Brigadeiro",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Coxinha",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Farofa",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Vatap\u00c3\u00a1",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Pastel",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Tacac\u00c3\u00a1",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Bai\u00c3\u00a3o de Dois",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Bob\u00c3\u00b3 de Camar\u00c3\u00a3o",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Quindim",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Bolo de Rolo",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Cacha\u00c3\u00a7a (Caipirinha)",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Salpic\u00c3\u00a3o",
+    "cuisine": "Brazilian"
+  },
+  {
+    "title": "Ceviche",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Lomo Saltado",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Aj\u00c3\u00ad de Gallina",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Cuy Chactado",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Anticuchos",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Rocoto Relleno",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Causa Rellena",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Papa a la Huancaina",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Tiradito",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Pollo a la Brasa",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Chupe de Camarones",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Arroz con Pato",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Carapulcra",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Mazamorra Morada",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Picarones",
+    "cuisine": "Peruvian"
+  },
+  {
+    "title": "Pizza Margherita",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Lasagna",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Spaghetti Carbonara",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Risotto alla Milanese",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Ossobuco",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Tiramisu",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Gelato",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Ravioli",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Pesto Genovese",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Focaccia",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Arancini",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Bistecca alla Fiorentina",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Caprese Salad",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Gnocchi",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Polenta",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Tortellini",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Minestrone",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Parmigiana di Melanzane",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Bruschetta",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Cacio e Pepe",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Prosciutto di Parma",
+    "cuisine": "Italian"
+  },
+  {
+    "title": "Coq au Vin",
+    "cuisine": "French"
+  },
+  {
+    "title": "Boeuf Bourguignon",
+    "cuisine": "French"
+  },
+  {
+    "title": "Croissant",
+    "cuisine": "French"
+  },
+  {
+    "title": "Baguette",
+    "cuisine": "French"
+  },
+  {
+    "title": "Ratatouille",
+    "cuisine": "French"
+  },
+  {
+    "title": "Soupe \u00c3\u00a0 l'Oignon",
+    "cuisine": "French"
+  },
+  {
+    "title": "Escargots de Bourgogne",
+    "cuisine": "French"
+  },
+  {
+    "title": "Bouillabaisse",
+    "cuisine": "French"
+  },
+  {
+    "title": "Quiche Lorraine",
+    "cuisine": "French"
+  },
+  {
+    "title": "Cassoulet",
+    "cuisine": "French"
+  },
+  {
+    "title": "Steak Frites",
+    "cuisine": "French"
+  },
+  {
+    "title": "Confit de Canard",
+    "cuisine": "French"
+  },
+  {
+    "title": "Salade Ni\u00c3\u00a7oise",
+    "cuisine": "French"
+  },
+  {
+    "title": "Cr\u00c3\u00a8me Br\u00c3\u00bbl\u00c3\u00a9e",
+    "cuisine": "French"
+  },
+  {
+    "title": "Pot-au-Feu",
+    "cuisine": "French"
+  },
+  {
+    "title": "Macarons",
+    "cuisine": "French"
+  },
+  {
+    "title": "\u00c3\u2030clair",
+    "cuisine": "French"
+  },
+  {
+    "title": "Souffl\u00c3\u00a9",
+    "cuisine": "French"
+  },
+  {
+    "title": "Foie Gras",
+    "cuisine": "French"
+  },
+  {
+    "title": "Tarte Tatin",
+    "cuisine": "French"
+  },
+  {
+    "title": "Paella Valenciana",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Jam\u00c3\u00b3n Ib\u00c3\u00a9rico",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Tortilla Espa\u00c3\u00b1ola",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Gazpacho",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Patatas Bravas",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Gambas al Ajillo",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Churros con Chocolate",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Croquetas",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Pulpo a la Gallega",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Fabada Asturiana",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Pisto",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Escalivada",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Crema Catalana",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Bocadillo de Calamares",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Albondigas",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Salmorejo",
+    "cuisine": "Spanish"
+  },
+  {
+    "title": "Moussaka",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Souvlaki",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Gyros",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Spanakopita",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Tzatziki",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Dolmades",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Greek Salad (Horiatiki)",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Feta Cheese",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Baklava",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Pastitsio",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Kleftiko",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Saganaki",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Loukoumades",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Fasolada",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Gemista",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Keftedes",
+    "cuisine": "Greek"
+  },
+  {
+    "title": "Peking Duck",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Kung Pao Chicken",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Mapo Tofu",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Dim Sum (Har Gow, Siu Mai)",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Char Siu",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Hot Pot",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Dumplings (Jiaozi)",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Spring Rolls",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Sweet and Sour Pork",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Fried Rice",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Chow Mein",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Wonton Soup",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Xiao Long Bao (Soup Dumplings)",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "General Tso's Chicken (American-Chinese staple)",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Hainanese Chicken Rice",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Zha Jiang Mian",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Biang Biang Noodles",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Mooncakes",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Scallion Pancakes",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Congee",
+    "cuisine": "Chinese"
+  },
+  {
+    "title": "Sushi",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Sashimi",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Ramen",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Tempura",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Udon",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Soba",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Miso Soup",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Yakitori",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Tonkatsu",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Okonomiyaki",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Takoyaki",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Sukiyaki",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Shabu-Shabu",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Gyoza",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Onigiri",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Matcha Sweets",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Unagi no Kabayaki",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Kaiseki Ryori",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Donburi",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Natto",
+    "cuisine": "Japanese"
+  },
+  {
+    "title": "Butter Chicken (Murgh Makhani)",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Chicken Tikka Masala",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Biryani",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Palak Paneer",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Chole Bhature",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Dosa",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Samosa",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Naan",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Tandoori Chicken",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Rogan Josh",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Dal Makhani",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Vada Pav",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Idli",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Sambar",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Pav Bhaji",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Pani Puri",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Gulab Jamun",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Barfi",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Aloo Gobi",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Vindaloo",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Korma",
+    "cuisine": "Indian"
+  },
+  {
+    "title": "Pad Thai",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Tom Yum Goong",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Green Curry (Gaeng Keow Wan)",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Som Tum (Papaya Salad)",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Massaman Curry",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Pad Kra Pao",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Tom Kha Gai",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Panang Curry",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Khao Soi",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Mango Sticky Rice",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Larb",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Satay",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Fried Rice (Khao Pad)",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Spring Rolls",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Fish Cakes (Tod Mun Pla)",
+    "cuisine": "Thai"
+  },
+  {
+    "title": "Pho (Beef/Chicken Noodle Soup)",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Banh Mi",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Goi Cuon (Fresh Spring Rolls)",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Bun Cha",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Banh Xeo",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Com Tam (Broken Rice)",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Ca Kho To (Caramelized Fish)",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Bun Bo Hue",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Cha Gio (Fried Spring Rolls)",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Mi Quang",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Che (Sweet Soup)",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Egg Coffee",
+    "cuisine": "Vietnamese"
+  },
+  {
+    "title": "Hummus",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Tabbouleh",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Baba Ghanoush",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Kibbeh",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Falafel",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Shawarma",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Fattoush",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Manakish",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Kafta",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Warak Enab (Stuffed Grape Leaves)",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Baklava",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Labneh",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Shish Taouk",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Mujadara",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Knafeh",
+    "cuisine": "Lebanese"
+  },
+  {
+    "title": "Tagine (Lamb/Chicken)",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Couscous",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Harira",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Pastilla (Bastilla)",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Zaalouk",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Chermoula",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Rfisa",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Mint Tea",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Chebakia",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Kefta Tagine",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Mechoui",
+    "cuisine": "Moroccan"
+  },
+  {
+    "title": "Doro Wat",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Injera",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Shiro",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Kitfo",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Tibs",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Misir Wat",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Gomen",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Firfir",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Key Wat",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Coffee (Bunna)",
+    "cuisine": "Ethiopian"
+  },
+  {
+    "title": "Jollof Rice",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Fufu",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Egusi Soup",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Suya (Spicy Skewers)",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Waakye",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Pounded Yam",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Pepper Soup",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Red Red (Bean Stew)",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Banku with Tilapia",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Moi Moi",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Efo Riro",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Banga Soup",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Groundnut Soup",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Kelewele",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Chin Chin",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Puff Puff",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Akara",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Tuo Zaafi",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Okra Soup",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Eba",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Zobo Drink",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Chapman",
+    "cuisine": "West African"
+  },
+  {
+    "title": "Adana Kebab",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Iskender Kebab",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Baklava",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Lahmacun",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Pide",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Dolma",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Manti (Dumplings)",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Menemen",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "B\u00c3\u00b6rek",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "K\u00c3\u00b6fte",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Mercimek \u00c3\u2021orbas\u00c4\u00b1 (Lentil Soup)",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Imam Bayildi",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "K\u00c3\u00bcnefe",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Simit",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Lokum (Turkish Delight)",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Cac\u00c4\u00b1k",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Kumpir",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "H\u00c3\u00bcnkar Be\u00c4\u0178endi",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Sarma",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Ayran",
+    "cuisine": "Turkish"
+  },
+  {
+    "title": "Ghormeh Sabzi (Herb Stew)",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Kebab Koobideh",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Fesenjan (Pomegranate Walnut Stew)",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Tahdig (Crispy Rice)",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Zereshk Polo (Barberry Rice)",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Gheimeh",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Ash Reshteh (Noodle Soup)",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Joojeh Kabab",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Mirza Ghassemi",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Kashk-e Bademjan",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Sholeh Zard",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Baghali Polo",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Abgoosht",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Tahchin",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Faludeh",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Doogh",
+    "cuisine": "Persian"
+  },
+  {
+    "title": "Pierogi / Varenyky",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Borscht",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Pelmeni",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Golabki / Holubtsi (Cabbage Rolls)",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Chicken Kiev",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Bigos (Hunter's Stew)",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Blini",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Pirozhki",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Shashlyk",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Olivier Salad",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Solyanka",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Draniki (Potato Pancakes)",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Syrniki",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Kholodets",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Kotlet Schabowy",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Okroshka",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Zhurek (Sour Rye Soup)",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Kvass",
+    "cuisine": "Eastern European"
+  },
+  {
+    "title": "Fish and Chips",
+    "cuisine": "British"
+  },
+  {
+    "title": "Sunday Roast (with Yorkshire Pudding)",
+    "cuisine": "British"
+  },
+  {
+    "title": "Shepherd's Pie",
+    "cuisine": "British"
+  },
+  {
+    "title": "Full English Breakfast",
+    "cuisine": "British"
+  },
+  {
+    "title": "Beef Wellington",
+    "cuisine": "British"
+  },
+  {
+    "title": "Chicken Tikka Masala (National Dish)",
+    "cuisine": "British"
+  },
+  {
+    "title": "Cornish Pasty",
+    "cuisine": "British"
+  },
+  {
+    "title": "Bangers and Mash",
+    "cuisine": "British"
+  },
+  {
+    "title": "Toad in the Hole",
+    "cuisine": "British"
+  },
+  {
+    "title": "Steak and Kidney Pie",
+    "cuisine": "British"
+  },
+  {
+    "title": "Scotch Egg",
+    "cuisine": "British"
+  },
+  {
+    "title": "Haggis",
+    "cuisine": "British"
+  },
+  {
+    "title": "Black Pudding",
+    "cuisine": "British"
+  },
+  {
+    "title": "Victoria Sponge",
+    "cuisine": "British"
+  },
+  {
+    "title": "Sticky Toffee Pudding",
+    "cuisine": "British"
+  },
+  {
+    "title": "Scones with Clotted Cream",
+    "cuisine": "British"
+  },
+  {
+    "title": "Crumpets",
+    "cuisine": "British"
+  },
+  {
+    "title": "Eton Mess",
+    "cuisine": "British"
+  },
+  {
+    "title": "Welsh Rarebit",
+    "cuisine": "British"
+  },
+  {
+    "title": "Schnitzel",
+    "cuisine": "German"
+  },
+  {
+    "title": "Bratwurst",
+    "cuisine": "German"
+  },
+  {
+    "title": "Currywurst",
+    "cuisine": "German"
+  },
+  {
+    "title": "Sauerkraut",
+    "cuisine": "German"
+  },
+  {
+    "title": "Kartoffelsalat (Potato Salad)",
+    "cuisine": "German"
+  },
+  {
+    "title": "Sp\u00c3\u00a4tzle",
+    "cuisine": "German"
+  },
+  {
+    "title": "Sauerbraten",
+    "cuisine": "German"
+  },
+  {
+    "title": "Pretzel (Brezel)",
+    "cuisine": "German"
+  },
+  {
+    "title": "Rouladen",
+    "cuisine": "German"
+  },
+  {
+    "title": "Kartoffelpuffer",
+    "cuisine": "German"
+  },
+  {
+    "title": "Weisswurst",
+    "cuisine": "German"
+  },
+  {
+    "title": "Maultaschen",
+    "cuisine": "German"
+  },
+  {
+    "title": "Haxen (Pork Knuckle)",
+    "cuisine": "German"
+  },
+  {
+    "title": "Leberk\u00c3\u00a4se",
+    "cuisine": "German"
+  },
+  {
+    "title": "Schwarzw\u00c3\u00a4lder Kirschtorte (Black Forest Cake)",
+    "cuisine": "German"
+  },
+  {
+    "title": "Stollen",
+    "cuisine": "German"
+  },
+  {
+    "title": "Apfelstrudel",
+    "cuisine": "German"
+  },
+  {
+    "title": "Biryani (Sindhi style)",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Nihari",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Haleem",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Chicken Karahi",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Seekh Kebab",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Chapli Kebab",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Sajji",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Paya",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Halwa Puri",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Charsi Tikka",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Mutton Korma",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Saag",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Zarda",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Gulab Jamun",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Lassi",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Naan / Roti",
+    "cuisine": "Pakistani"
+  },
+  {
+    "title": "Chicken/Pork Adobo",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Sinigang",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Lechon (Roasted Pig)",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Kare-Kare",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Sisig",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Pancit (Canton/Bihon)",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Lumpia (Shanghai/Sariwa)",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Halo-Halo",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Balut",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Dinuguan",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Longganisa",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Beef Tapa",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Champorado",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Bistek Tagalog",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Kaldereta",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Tinola",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Bibingka",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Ensaymada",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Kinilaw",
+    "cuisine": "Filipino"
+  },
+  {
+    "title": "Nasi Goreng",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Beef Rendang",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Satay",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Laksa",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Nasi Lemak",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Gado-Gado",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Sambal",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Bakso",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Char Kway Teow",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Hainanese Chicken Rice",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Roti Canai",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Martabak",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Soto Ayam",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Mee Goreng",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Cendol",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Otak-Otak",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Ais Kacang",
+    "cuisine": "Indonesian / Malaysian"
+  },
+  {
+    "title": "Kimchi",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Bibimbap",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Bulgogi",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Korean Fried Chicken",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Tteokbokki",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Japchae",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Samgyeopsal (BBQ Pork Belly)",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Kimchi Jjigae",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Sundubu Jjigae",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Haemul Pajeon",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Gimbap",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Mandu",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Naengmyeon",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Dakgalbi",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Bossam",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Galbi",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Bingsu",
+    "cuisine": "Korean"
+  },
+  {
+    "title": "Jerk Chicken / Pork",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Ackee and Saltfish",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Curry Goat",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Rice and Peas",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Jamaican Patties",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Oxtail Stew",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Escovitch Fish",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Callaloo",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Bammy",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Festival",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Mannish Water",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Pepper Pot Soup",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Brown Stew Chicken",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Rum Cake",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Sorrel Drink",
+    "cuisine": "Jamaican"
+  },
+  {
+    "title": "Asado (BBQ)",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Empanadas (Beef/Humita)",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Chorip\u00c3\u00a1n",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Provoleta",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Milanesa",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Chimichurri",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Locro",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Matambre",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Humita",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Dulce de Leche",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Alfajores",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Flan Mixto",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Fugazzeta (Pizza)",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Yerba Mate",
+    "cuisine": "Argentinian"
+  },
+  {
+    "title": "Poutine",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Butter Tarts",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Nanaimo Bars",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Tourti\u00c3\u00a8re",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Montreal Smoked Meat",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Peameal Bacon",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Bannock",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Split Pea Soup",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Caesar Cocktail",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "BeaverTails",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Saskatoon Berry Pie",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Maple Taffy",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Halifax Donair",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Ketchup Chips",
+    "cuisine": "Canadian"
+  },
+  {
+    "title": "Montreal Bagels",
+    "cuisine": "Canadian"
+  }
+]

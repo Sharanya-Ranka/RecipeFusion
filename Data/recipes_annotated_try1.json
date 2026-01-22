@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "000095fc1d",
+    "ingredients": [
+      {
+        "text": "yogurt, greek, plain, nonfat"
+      },
+      {
+        "text": "strawberries, raw"
+      },
+      {
+        "text": "cereals ready-to-eat, granola, homemade"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Layer all ingredients in a serving dish."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "8"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/4"
+      }
+    ],
+    "title": "Yogurt Parfaits",
+    "unit": [
+      {
+        "text": "ounce"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      }
+    ],
+    "url": "http://tastykitchen.com/recipes/breakfastbrunch/yogurt-parfaits/",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this recipe is 'Sweet' due to the strawberries and granola, and 'Acidic/Sour' because of the yogurt. The texture is 'Creamy/Rich' from the yogurt, and the technique is 'Non-Thermal/Chemical' since it involves no cooking, just assembly. The architecture is 'Layered/Stacked' as the ingredients are layered in a dish.",
+      "flavor_profile": [
+        "Sweet",
+        "Acidic/Sour"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Non-Thermal/Chemical",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "00051d5b9d",
+    "ingredients": [
+      {
+        "text": "sugars, granulated"
+      },
+      {
+        "text": "oil, corn, peanut, and olive"
+      },
+      {
+        "text": "egg substitute, powder"
+      },
+      {
+        "text": "orange juice, raw"
+      },
+      {
+        "text": "orange juice, raw"
+      },
+      {
+        "text": "leavening agents, baking powder, double-acting, sodium aluminum sulfate"
+      },
+      {
+        "text": "wheat flour, white, all-purpose, unenriched"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Cream sugar and butter together till smooth."
+      },
+      {
+        "text": "Add in egg beaters, orange rind, orange juice, and mix well."
+      },
+      {
+        "text": "Mix together low sodium baking powder and flour."
+      },
+      {
+        "text": "Add in to creamed mix and mix well."
+      },
+      {
+        "text": "Roll dough into 1 inch balls and place on ungreased cookie sheet."
+      },
+      {
+        "text": "Rub small amount of salt free butter on bottom of glass."
+      },
+      {
+        "text": "Dip glass in granulated sugar."
+      },
+      {
+        "text": "Flatten cookie dough ball slightly using flat end of glass."
+      },
+      {
+        "text": "Bake at 300 degrees for 10-12 min."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "1/2"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "1/4"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/4"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "3 1/2"
+      }
+    ],
+    "title": "Salt Free, Low Cholesterol Sugar Cookies Recipe",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "cup"
+      }
+    ],
+    "url": "http://cookeatshare.com/recipes/salt-free-low-cholesterol-sugar-cookies-6256",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this recipe is 'Sweet' due to the use of granulated sugar and orange juice, and 'Acidic/Sour' from the orange juice. The texture is 'Creamy/Rich' because of the creaming process with sugar and butter. The technique is 'Non-Thermal/Chemical' as it involves mixing ingredients without any cooking until baking. The architecture is 'Layered/Stacked' as the cookies are formed into layers when baked.",
+      "flavor_profile": [
+        "Sweet",
+        "Acidic/Sour"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Non-Thermal/Chemical",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "00059b093b",
+    "ingredients": [
+      {
+        "text": "chicken, broilers or fryers, wing, meat and skin, raw"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "spices, pepper, black"
+      },
+      {
+        "text": "oil, olive, salad or cooking"
+      },
+      {
+        "text": "butter, without salt"
+      },
+      {
+        "text": "sauce, hot chile, sriracha"
+      },
+      {
+        "text": "honey"
+      },
+      {
+        "text": "rice, white, long-grain, regular, unenriched, cooked without salt"
+      },
+      {
+        "text": "soy sauce made from soy (tamari)"
+      },
+      {
+        "text": "sauce, hoisin, ready-to-serve"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "spices, coriander seed"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Preheat oven to 400 degrees F."
+      },
+      {
+        "text": "In a large bowl, toss the wings with salt and pepper and oil."
+      },
+      {
+        "text": "Line a sheet pan with nonstick foil or parchment paper, and spread the wings evenly on the pan."
+      },
+      {
+        "text": "Bake for about 50 minutes, turning the wings halfway through."
+      },
+      {
+        "text": "In the last couple of minutes, you can turn on the broiler to get them to really crisp up."
+      },
+      {
+        "text": "Keep an eye on them, though!"
+      },
+      {
+        "text": "When the wings are done, melt the butter in a skillet or wok and add the Sriracha, honey, rice wine, soy sauce, hoisin, and salt."
+      },
+      {
+        "text": "Stir over low heat until bubbly."
+      },
+      {
+        "text": "Transfer the wings from the baking sheet into the pan with the sauce."
+      },
+      {
+        "text": "Toss until coated."
+      },
+      {
+        "text": "Garnish with chopped cilantro and serve immediately."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "3"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/2"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "3"
+      },
+      {
+        "text": "1/4"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/2"
+      },
+      {
+        "text": "2"
+      }
+    ],
+    "title": "Honey Sriracha Chicken Wings",
+    "unit": [
+      {
+        "text": "pound"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "tablespoon"
+      }
+    ],
+    "url": "http://tastykitchen.com/recipes/main-courses/honey-sriracha-chicken-wings/",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this dish is 'Sweet' due to the honey and 'Acidic/Sour' from the Sriracha and soy sauce. The texture is 'Creamy/Rich' because of the butter and sauce coating the wings. The technique is 'Wet Low-Heat' as the wings are baked and then tossed in a sauce. The architecture is 'Layered/Stacked' since the wings are coated in a sauce and served together.",
+      "flavor_profile": [
+        "Sweet",
+        "Acidic/Sour"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Wet Low-Heat",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "0005fc89f7",
+    "ingredients": [
+      {
+        "text": "crustaceans, shrimp, raw (not previously frozen)"
+      },
+      {
+        "text": "onions, spring or scallions (includes tops and bulb), raw"
+      },
+      {
+        "text": "celery, raw"
+      },
+      {
+        "text": "capers, canned"
+      },
+      {
+        "text": "olives, ripe, canned (small-extra large)"
+      },
+      {
+        "text": "oil, olive, salad or cooking"
+      },
+      {
+        "text": "salad dressing, mayonnaise, regular"
+      },
+      {
+        "text": "celery, raw"
+      },
+      {
+        "text": "lemon juice, raw"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "In a large bowl, toss the shrimp, green onions, celery, capers, black olives, oil and vinegar dressing, mayonnaise, celery seed, and lemon juice."
+      },
+      {
+        "text": "Chill at least 1 hour in the refrigerator before serving."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "1 1/2"
+      },
+      {
+        "text": "3"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/2"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1"
+      }
+    ],
+    "title": "Shrimp and Caper Salad",
+    "unit": [
+      {
+        "text": "pound"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "dash"
+      }
+    ],
+    "url": "http://allrecipes.com/recipe/shrimp-and-caper-salad/",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this dish is 'Sweet' due to the natural sweetness of shrimp and the olives, and 'Acidic/Sour' from the lemon juice and capers. The texture is 'Creamy/Rich' because of the mayonnaise. The technique is 'Non-Thermal/Chemical' as it involves no cooking, just mixing and chilling. The architecture is 'Layered/Stacked' since the ingredients are combined in layers within the bowl.",
+      "flavor_profile": [
+        "Sweet",
+        "Acidic/Sour"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Non-Thermal/Chemical",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "0006ca31f4",
+    "ingredients": [
+      {
+        "text": "cocoa, dry powder, unsweetened"
+      },
+      {
+        "text": "honey"
+      },
+      {
+        "text": "peanut butter, smooth style, without salt"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Measure out the cocoa powder into a mixing bowl."
+      },
+      {
+        "text": "Grease your measuring cup with a little oil or cooking spray to measure out 1/2 cup honey, and mix with the cocoa powder with a fork or whisk."
+      },
+      {
+        "text": "Blend until the mixture resembles frosting and there are no loose cocoa particles floating around."
+      },
+      {
+        "text": "Cut in the peanut butter, until the chocolate mix absorbs it."
+      },
+      {
+        "text": "Form balls of the mixture with your hands and place on a plate, and freeze for at least 2 hours prior to eating."
+      },
+      {
+        "text": "Can be eaten cold or frozen."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "12"
+      },
+      {
+        "text": "12"
+      },
+      {
+        "text": "1"
+      }
+    ],
+    "title": "Natural Peanut Butter Chocolate Bon Bons",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      }
+    ],
+    "url": "http://www.food.com/recipe/natural-peanut-butter-chocolate-bon-bons-449265",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this recipe is 'Sweet' due to the honey and peanut butter, and 'Acidic/Sour' is not applicable here, but the sweetness is prominent. The texture is 'Creamy/Rich' because of the peanut butter and the blended mixture. The technique is 'Non-Thermal/Chemical' since it involves mixing and forming without cooking. The architecture is 'Layered/Stacked' as the mixture is formed into balls.",
+      "flavor_profile": [
+        "Sweet"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Non-Thermal/Chemical",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "00073a6b36",
+    "ingredients": [
+      {
+        "text": "cheese, pasteurized process, american, without added vitamin d"
+      },
+      {
+        "text": "milk, fluid, 1% fat, without added vitamin a and vitamin d"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "spices, pepper, red or cayenne"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Put milk, onion salt and pepper sauce into a medium saucepan."
+      },
+      {
+        "text": "Tear cheese into small pieces and add to pan."
+      },
+      {
+        "text": "Heat over medium-low to medium heat until cheese is melted and mixture is smooth."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "6"
+      },
+      {
+        "text": "13"
+      },
+      {
+        "text": "14"
+      },
+      {
+        "text": "1"
+      }
+    ],
+    "title": "Easy Cheese Sauce",
+    "unit": [
+      {
+        "text": "ounce"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "drop"
+      }
+    ],
+    "url": "http://www.food.com/recipe/easy-cheese-sauce-158542",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this sauce is 'Creamy/Rich' due to the melted cheese and milk, 'Sweet' is not applicable here, but 'Acidic/Sour' could be considered due to the spices, 'Non-Thermal' is incorrect as it involves heating, and 'Layered/Stacked' is not applicable since it's a homogeneous mixture.",
+      "flavor_profile": [
+        "Umami/Savory"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Wet Low-Heat",
+      "architecture": "Homogeneous"
+    }
+  },
+  {
+    "id": "0007c8edef",
+    "ingredients": [
+      {
+        "text": "spartan, real semi-sweet chocolate baking chips, upc: 011213162966"
+      },
+      {
+        "text": "cheese, parmesan, hard"
+      },
+      {
+        "text": "milk, buttermilk, fluid, cultured, lowfat"
+      },
+      {
+        "text": "sugars, granulated"
+      },
+      {
+        "text": "salt, table"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Heat chocolate on top of double boiler."
+      },
+      {
+        "text": "Combine cream cheese with lowfat milk and gradually add in sugar and salt."
+      },
+      {
+        "text": "Stir in melted chocolate and beat till smooth."
+      },
+      {
+        "text": "Makes 2 c. frosting."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "3"
+      },
+      {
+        "text": "3"
+      },
+      {
+        "text": "1/4"
+      },
+      {
+        "text": "4"
+      },
+      {
+        "text": "1/2"
+      }
+    ],
+    "title": "Easy Chocolate Frosting Recipe",
+    "unit": [
+      {
+        "text": "ounce"
+      },
+      {
+        "text": "ounce"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      }
+    ],
+    "url": "http://cookeatshare.com/recipes/easy-chocolate-frosting-9995",
+    "annotations": {
+      "thinking": "The frosting is 'Sweet' due to the granulated sugar and chocolate, and 'Acidic/Sour' from the buttermilk. The texture is 'Creamy/Rich' because of the cream cheese and melted chocolate. The technique is 'Non-Thermal/Chemical' as it involves mixing ingredients without cooking them. The architecture is 'Layered/Stacked' since frosting is typically applied in layers on cakes or desserts.",
+      "flavor_profile": [
+        "Sweet",
+        "Acidic/Sour"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Non-Thermal/Chemical",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "0007f5f800",
+    "ingredients": [
+      {
+        "text": "cornmeal, degermed, unenriched, yellow"
+      },
+      {
+        "text": "wheat flour, white, all-purpose, unenriched"
+      },
+      {
+        "text": "seeds, pumpkin and squash seeds, whole, roasted, without salt"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "sugars, granulated"
+      },
+      {
+        "text": "spices, pepper, red or cayenne"
+      },
+      {
+        "text": "butter, without salt"
+      },
+      {
+        "text": "milk, fluid, 1% fat, without added vitamin a and vitamin d"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "In a large skillet, stir the cornmeal over moderate heat, shaking the pan occasionally, until lightly toasted, about 2 minutes."
+      },
+      {
+        "text": "Transfer to a plate to cool."
+      },
+      {
+        "text": "In a medium bowl, combine the cornmeal with the flour, 1/2 cup of the pumpkin seeds, the salt, sugar and crushed red pepper."
+      },
+      {
+        "text": "Using your fingers, work the butter into the cornmeal mixture until incorporated."
+      },
+      {
+        "text": "Mix in the milk, pressing the dough with your hands to form a ball; add a little more milk if necessary."
+      },
+      {
+        "text": "Cover the dough and refrigerate until chilled and firm, about 1 hour."
+      },
+      {
+        "text": "Preheat the oven to 350."
+      },
+      {
+        "text": "Butter 2 baking sheets."
+      },
+      {
+        "text": "Pinch off 1-inch pieces of dough and roll into balls."
+      },
+      {
+        "text": "Arrange the balls on the baking sheet and press into 2-inch rounds with a flat-bottomed glass."
+      },
+      {
+        "text": "Press the remaining 1/4 cup of pumpkin seeds into the rounds."
+      },
+      {
+        "text": "Bake the crackers for about 10 minutes, or until browned around the edges."
+      },
+      {
+        "text": "Let cool for 5 minutes, then transfer to a large plate."
+      },
+      {
+        "text": "Serve warm or at room temperature."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "1"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "6"
+      },
+      {
+        "text": "3"
+      }
+    ],
+    "title": "Cornmeal Crackers with Pumpkin Seeds",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      }
+    ],
+    "url": "http://www.foodandwine.com/recipes/cornmeal-crackers-with-pumpkin-seeds",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that the recipe includes sugar and pumpkin seeds which contribute to a 'Sweet' flavor profile, while the use of spices like cayenne adds a hint of 'Spicy/Heat'. The texture is 'Crispy/Crunchy' due to the baking process, and the technique is 'Dry High-Heat' as the crackers are baked. The architecture is 'Discrete Components' since the crackers are individual pieces.",
+      "flavor_profile": [
+        "Sweet",
+        "Spicy/Heat"
+      ],
+      "texture": "Crispy/Crunchy",
+      "technique": "Dry High-Heat",
+      "architecture": "Discrete Components"
+    }
+  },
+  {
+    "id": "0008c6e39a",
+    "ingredients": [
+      {
+        "text": "sugars, powdered"
+      },
+      {
+        "text": "wheat flour, white, cake, enriched"
+      },
+      {
+        "text": "cocoa, dry powder, unsweetened"
+      },
+      {
+        "text": "egg, white, raw, fresh"
+      },
+      {
+        "text": "sugars, granulated"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "orange juice, raw"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Move oven rack to lowest position."
+      },
+      {
+        "text": "Heat oven to 375F (190C)."
+      },
+      {
+        "text": "Sift together powdered sugar, flour, and cocoa."
+      },
+      {
+        "text": "Beat egg whites and cream of tartar in large bowl on medium speed until foamy."
+      },
+      {
+        "text": "Beat in granulated sugar, 2 tablespoon at a time, on high speed, adding salt with the last addition of sugar."
+      },
+      {
+        "text": "Continue beating until stiff and glossy."
+      },
+      {
+        "text": "Do not underbeat."
+      },
+      {
+        "text": "Sprinkle cocoa mixture, 1 tablespoon at a time, over meringue, folding in just until cocoa mixture disappears."
+      },
+      {
+        "text": "Spread batter in ungreased tube pan, 10x4 inches."
+      },
+      {
+        "text": "Gently cut through batter with metal spatula."
+      },
+      {
+        "text": "Bake 30 to 35 minutes or until cracks feel dry and top springs back when touched lightly."
+      },
+      {
+        "text": "Invert pan onto metal funnel or glass bottle about 2 hours or until cake is completely cool."
+      },
+      {
+        "text": "Remove from pan."
+      },
+      {
+        "text": "Slice off top of cake about 1 inch down; set aside."
+      },
+      {
+        "text": "Cut down into cake 1 inch from outer edge and 1 inch from edge of hole, leaving substantial inchwalls inch on each side."
+      },
+      {
+        "text": "Remove cake within cuts with curved knife or spoon, being careful to leave a base of cake 1 inch thick."
+      },
+      {
+        "text": "Spoon sherbet into cake cavity; smooth top."
+      },
+      {
+        "text": "Replace top of cake."
+      },
+      {
+        "text": "Cover and freeze about 3 hours or until firm."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "1 1/2"
+      },
+      {
+        "text": "3/4"
+      },
+      {
+        "text": "1/4"
+      },
+      {
+        "text": "1 1/2"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/4"
+      },
+      {
+        "text": "3"
+      }
+    ],
+    "title": "Chocolate-Orange Angel Food Cake",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "cup"
+      }
+    ],
+    "url": "https://recipeland.com/recipe/v/chocolate-orange-angel-food-cak-40981",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this cake has a 'Sweet' flavor profile due to the sugars and 'Acidic/Sour' from the orange juice. The texture is 'Creamy/Rich' because of the meringue and sherbet filling. The technique is 'Non-Thermal/Chemical' as it involves whipping and folding without cooking, and the architecture is 'Layered/Stacked' due to the cake layers and filling.",
+      "flavor_profile": [
+        "Sweet",
+        "Acidic/Sour"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Non-Thermal/Chemical",
+      "architecture": "Layered/Stacked"
+    }
+  },
+  {
+    "id": "0009785a2e",
+    "ingredients": [
+      {
+        "text": "rice, white, long-grain, regular, unenriched, cooked without salt"
+      },
+      {
+        "text": "water, bottled, generic"
+      },
+      {
+        "text": "butter, without salt"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "spices, pepper, black"
+      },
+      {
+        "text": "lemon juice, raw"
+      },
+      {
+        "text": "capers, canned"
+      },
+      {
+        "text": "parsley, fresh"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Add rice to a large pan of boiling water."
+      },
+      {
+        "text": "Cook over high heat about 15 minutes, until just tender."
+      },
+      {
+        "text": "Watch carefully to prevent overcooking."
+      },
+      {
+        "text": "Drain and rise thoroughly."
+      },
+      {
+        "text": "Heat 1 tablespoon butter in a heavy skillet or pan over low heat."
+      },
+      {
+        "text": "(I usually use same pan I used to cook the rice."
+      },
+      {
+        "text": ")."
+      },
+      {
+        "text": "Add rice, salt, and pepper."
+      },
+      {
+        "text": "Heat, stirring gently with a fork."
+      },
+      {
+        "text": "Stir in lemon juice, capers, and parsley and remove from heat."
+      },
+      {
+        "text": "Stir in remaining butter and adjust seasonings to taste."
+      },
+      {
+        "text": "Serve immediately."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "1"
+      },
+      {
+        "text": "3"
+      },
+      {
+        "text": "3"
+      },
+      {
+        "text": "12"
+      },
+      {
+        "text": "14"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "2"
+      }
+    ],
+    "title": "Rice With Lemon, Capers & Parsley",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      }
+    ],
+    "url": "http://www.food.com/recipe/rice-with-lemon-capers-parsley-390581",
+    "annotations": {
+      "thinking": "The reasoning for the assigned tags is that this dish is 'Acidic/Sour' due to the lemon juice and 'Savory' from the rice and capers. It is 'Creamy/Rich' because of the butter used, and the technique is 'Wet Low-Heat' as it involves cooking rice in boiling water and then heating in a skillet. The architecture is 'Homogeneous' since all ingredients are mixed together rather than layered or stacked.",
+      "flavor_profile": [
+        "Acidic/Sour",
+        "Umami/Savory"
+      ],
+      "texture": "Creamy/Rich",
+      "technique": "Wet Low-Heat",
+      "architecture": "Homogeneous"
+    }
+  }
+]

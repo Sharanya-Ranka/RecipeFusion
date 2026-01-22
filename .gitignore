@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+checkpoint*/
+
+Models/
+
+*.cer
+
+
+__pycache__/
+
+recipes_with_nutritional_info.json
+
+*.pth

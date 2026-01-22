@@ -1,0 +1,518 @@
+[
+  {
+    "id": "0251ae89f5",
+    "ingredients": [
+      {
+        "text": "pork, fresh, loin, tenderloin, separable lean only, raw"
+      },
+      {
+        "text": "pineapple juice, canned or bottled, unsweetened, without added ascorbic acid"
+      },
+      {
+        "text": "pineapple, raw, all varieties"
+      },
+      {
+        "text": "soy sauce made from soy (tamari)"
+      },
+      {
+        "text": "sugars, brown"
+      },
+      {
+        "text": "oil, olive, salad or cooking"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Mix the pineapple juice, sugar, and soy sauce in a large bowl."
+      },
+      {
+        "text": "Cut the pork into fairly large cubes, about 2\", and marinate pork with the pineapple juice, sugar, and soy sauce mixture for about 1 to 3 hours."
+      },
+      {
+        "text": "Remove the pork from the marinade and set the remaining mixture aside."
+      },
+      {
+        "text": "Heat the oil in a pan and fry the marinated pork until the meat turns light brown (approximately 3 to 5 minutes)."
+      },
+      {
+        "text": "Pour in the remaining marinade mixture together with the pineapple chunks and simmer for 10 to 15 minutes."
+      },
+      {
+        "text": "Add salt and pepper to taste."
+      },
+      {
+        "text": "We usually serve this with jasmine rice."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "3"
+      },
+      {
+        "text": "5"
+      },
+      {
+        "text": "3"
+      }
+    ],
+    "title": "Pork Hamonado",
+    "unit": [
+      {
+        "text": "pound"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      }
+    ],
+    "url": "http://www.food.com/recipe/pork-hamonado-404265",
+    "annotations": {
+      "rationale": "The dish features a combination of sweet pineapple and brown sugar with savory soy sauce, creating a sweet and umami flavor profile. The use of pork and the cooking method suggests a Filipino cuisine influence, while the marinated and fried pork contributes to a tender and juicy texture.",
+      "flavor_profile": [
+        "sweet",
+        "savory",
+        "umami"
+      ],
+      "cuisine": [
+        "Filipino"
+      ],
+      "texture": [
+        "tender",
+        "juicy"
+      ]
+    }
+  },
+  {
+    "id": "026f93fbea",
+    "ingredients": [
+      {
+        "text": "fish, salmon, atlantic, wild, raw"
+      },
+      {
+        "text": "edamame, frozen, prepared"
+      },
+      {
+        "text": "carrots, raw"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "spices, pepper, black"
+      },
+      {
+        "text": "oil, olive, salad or cooking"
+      },
+      {
+        "text": "butter, without salt"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Put salmon in a baking dish."
+      },
+      {
+        "text": "Bake it for 20 minutes, or until the fish is fully cooked."
+      },
+      {
+        "text": "Season with salt, pepper, and olive oil."
+      },
+      {
+        "text": "Slice the carrots and put in a pan with edamame and butter."
+      },
+      {
+        "text": "Season with salt and pepper."
+      },
+      {
+        "text": "Cook it for a few minutes."
+      },
+      {
+        "text": "When the salmon is ready, add the vegetables to the baking dish together with the salmon."
+      },
+      {
+        "text": "Bake it for 5 more minutes."
+      },
+      {
+        "text": "It goes well together rice or some pasta."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "150"
+      },
+      {
+        "text": "200"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1"
+      }
+    ],
+    "title": "Salmon with Vegetables",
+    "unit": [
+      {
+        "text": "kg"
+      },
+      {
+        "text": "g"
+      },
+      {
+        "text": "g"
+      },
+      {
+        "text": "pinch"
+      },
+      {
+        "text": "pinch"
+      },
+      {
+        "text": "tablespoon"
+      },
+      {
+        "text": "tablespoon"
+      }
+    ],
+    "url": "https://cookpad.com/us/recipes/337854-salmon-with-vegetables",
+    "annotations": {
+      "rationale": "The dish features salmon and vegetables, which typically have a savory flavor profile enhanced by the use of salt, pepper, and olive oil. The combination of ingredients suggests a Mediterranean cuisine influence, and the cooking methods result in a soft texture for the salmon and a tender texture for the vegetables.",
+      "flavor_profile": [
+        "savory"
+      ],
+      "cuisine": [
+        "Mediterranean"
+      ],
+      "texture": [
+        "soft",
+        "tender"
+      ]
+    }
+  },
+  {
+    "id": "04e3674348",
+    "ingredients": [
+      {
+        "text": "jams and preserves, apricot"
+      },
+      {
+        "text": "water, bottled, generic"
+      },
+      {
+        "text": "lemon juice, raw"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Method:PUT all the ingredients in a saucepan and stir well till it is thoroughly blended and mix is smooth."
+      },
+      {
+        "text": "Boil for 10 to 15 min then force the mix through a fine wire sieve."
+      },
+      {
+        "text": "Brush the hot glaze over the cake."
+      },
+      {
+        "text": "(You can keep the rest of the glaze in a covered container in the refrigerator."
+      },
+      {
+        "text": "It will last for a fortnight.)"
+      }
+    ],
+    "quantity": [
+      {
+        "text": "225"
+      },
+      {
+        "text": "55"
+      },
+      {
+        "text": "1 3/4"
+      }
+    ],
+    "title": "Apricot Gel Glaze Recipe",
+    "unit": [
+      {
+        "text": "g"
+      },
+      {
+        "text": "ml"
+      },
+      {
+        "text": "teaspoon"
+      }
+    ],
+    "url": "http://cookeatshare.com/recipes/apricot-gel-glaze-68857",
+    "annotations": {
+      "rationale": "The recipe features apricot jam, which provides sweetness, and lemon juice, which adds a sour note, creating a sweet and tangy flavor profile. The use of a glaze indicates a smooth and liquid texture, typical of fruit-based glazes.",
+      "flavor_profile": [
+        "sweet",
+        "sour"
+      ],
+      "cuisine": [
+        "Fusion",
+        "Dessert"
+      ],
+      "texture": [
+        "liquid",
+        "smooth"
+      ]
+    }
+  },
+  {
+    "id": "0721dd18be",
+    "ingredients": [
+      {
+        "text": "raspberries, raw"
+      },
+      {
+        "text": "catsup"
+      },
+      {
+        "text": "mustard, prepared, yellow"
+      },
+      {
+        "text": "vinegar, red wine"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "In a small saucepan over low heat, melt preserves."
+      },
+      {
+        "text": "Stir in catsup, dry mustard, and red wine vinegar."
+      },
+      {
+        "text": "Serve warm or at room temperature."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "13"
+      },
+      {
+        "text": "12"
+      },
+      {
+        "text": "12"
+      },
+      {
+        "text": "2"
+      }
+    ],
+    "title": "Berry Good Barbecue Sauce",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "tablespoon"
+      }
+    ],
+    "url": "http://www.food.com/recipe/berry-good-barbecue-sauce-403848",
+    "annotations": {
+      "rationale": "The combination of raspberries, catsup, mustard, and vinegar creates a sweet and tangy flavor profile, typical of barbecue sauces. The use of fruit and vinegar suggests a fusion of flavors, leaning towards American cuisine, while the sauce's consistency is likely to be smooth and somewhat thick.",
+      "flavor_profile": [
+        "sweet",
+        "tangy",
+        "savory"
+      ],
+      "cuisine": [
+        "American",
+        "Fusion"
+      ],
+      "texture": [
+        "smooth",
+        "thick"
+      ]
+    }
+  },
+  {
+    "id": "09cecac308",
+    "ingredients": [
+      {
+        "text": "nuts, walnuts, english"
+      },
+      {
+        "text": "sugars, powdered"
+      },
+      {
+        "text": "sugars, brown"
+      },
+      {
+        "text": "spices, cinnamon, ground"
+      },
+      {
+        "text": "salt, table"
+      },
+      {
+        "text": "spices, pepper, red or cayenne"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Preheat oven to 350 degrees."
+      },
+      {
+        "text": "Blanch walnuts in boiling water for 30 seconds to one minute."
+      },
+      {
+        "text": "Drain in a colander."
+      },
+      {
+        "text": "While still wet, add in all spices."
+      },
+      {
+        "text": "Toss well with a spoon to coat all nuts."
+      },
+      {
+        "text": "Spread on a parchment-lined baking sheet and bake for 15-20 minutes."
+      }
+    ],
+    "quantity": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "13"
+      },
+      {
+        "text": "13"
+      },
+      {
+        "text": "1"
+      },
+      {
+        "text": "1/2"
+      },
+      {
+        "text": "1/4"
+      }
+    ],
+    "title": "Spiced Candied Walnuts",
+    "unit": [
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "cup"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      },
+      {
+        "text": "teaspoon"
+      }
+    ],
+    "url": "http://tastykitchen.com/recipes/appetizers-and-snacks/spiced-candied-walnuts/",
+    "annotations": {
+      "rationale": "The recipe features sweet ingredients like powdered and brown sugars, combined with spices such as cinnamon and cayenne, creating a sweet and spicy flavor profile. The use of walnuts suggests a nutty element, and the baking process contributes to a crunchy texture.",
+      "flavor_profile": [
+        "sweet",
+        "spicy",
+        "nutty"
+      ],
+      "cuisine": [
+        "Fusion"
+      ],
+      "texture": [
+        "crunchy"
+      ]
+    }
+  },
+  {
+    "id": "0a8647ae11",
+    "ingredients": [
+      {
+        "text": "orange juice, raw"
+      },
+      {
+        "text": "blueberries, raw"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Sprinkle blueberries into 1/2 glass OJ."
+      },
+      {
+        "text": "Microwave for 15 seconds, until the color from the blueberries starts to blend into the OJ."
+      },
+      {
+        "text": "Enjoy!"
+      }
+    ],
+    "quantity": [
+      {
+        "text": "12"
+      },
+      {
+        "text": "14"
+      }
+    ],
+    "title": "Maine Sunrise",
+    "unit": [
+      {
+        "text": "glass"
+      },
+      {
+        "text": "cup"
+      }
+    ],
+    "url": "http://www.food.com/recipe/maine-sunrise-69506",
+    "annotations": {
+      "rationale": "The recipe features orange juice and blueberries, which are both sweet and fruity, contributing to a predominantly sweet flavor profile. The use of raw ingredients suggests a fresh and light dish typical of breakfast or brunch, aligning it with American cuisine. The texture is primarily liquid from the juice, with a soft element from the blueberries.",
+      "flavor_profile": [
+        "sweet",
+        "fruity"
+      ],
+      "cuisine": [
+        "American"
+      ],
+      "texture": [
+        "liquid",
+        "soft"
+      ]
+    }
+  }
+]
