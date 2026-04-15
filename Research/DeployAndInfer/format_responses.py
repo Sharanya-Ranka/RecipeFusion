@@ -50,7 +50,7 @@ def extract_fusion_data(fusion_string):
 
 
 def format_response(response):
-    resp_str = response["response"]
+    resp_str = response["fusion_recipe"]
     fusion_formulation = extract_fusion_data(resp_str)
 
     return {**response, "fusion_formulation": fusion_formulation}
@@ -58,9 +58,9 @@ def format_response(response):
 
 RESULTS_FOLDER = r"D:\Sharanya Personal\RecipeResearch\Results"
 # Configuration
-INPUT_JSON = os.path.join(RESULTS_FOLDER, "responses.json")
+INPUT_JSON = os.path.join(RESULTS_FOLDER, "fusion_results.json")
 
-OUTPUT_JSON = os.path.join(RESULTS_FOLDER, "responses_formatted.json")
+OUTPUT_JSON = os.path.join(RESULTS_FOLDER, "fusion_results_formatted.json")
 # os.makedirs(OUTPUT_JSON, exist_ok=True)
 
 

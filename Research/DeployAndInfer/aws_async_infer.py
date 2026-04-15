@@ -10,7 +10,7 @@ def process_inference_batch(folder_path, input_filename, output_filename):
     sm_runtime = boto3.client("sagemaker-runtime")
 
     bucket = "test-bucket-649768096657"
-    endpoint_name = "qwen-4b-asyncdemo"
+    endpoint_name = "llama-8b-async"
 
     # Path setup
     input_path = os.path.join(folder_path, input_filename)
@@ -40,9 +40,11 @@ def process_inference_batch(folder_path, input_filename, output_filename):
 
         payload = {
             "messages": messages,
-            "max_tokens": 6000,
-            "temperature": 0.7,
-            "top_p": 0.9,
+            "parameters": {
+                "max_new_tokens": 10000,
+                "temperature": 0.7,
+                "top_p": 0.9,
+            },
         }
 
         # S3 Setup
@@ -90,7 +92,7 @@ if __name__ == "__main__":
     # Hardcoded paths
     FOLDER_PATH = r"D:\Sharanya Personal\RecipeResearch\Results"
     INPUT_FILENAME = "requests_raw.json"
-    OUTPUT_FILENAME = "requests_info.json"
+    OUTPUT_FILENAME = "requests_info_llama8b.json"
 
     # Ensure folder exists
     if not os.path.exists(FOLDER_PATH):

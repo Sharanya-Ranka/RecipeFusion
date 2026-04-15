@@ -11,3 +11,9 @@ __pycache__/
 recipes_with_nutritional_info.json
 
 *.pth
+
+Results/
+outputs/
+Presentation/
+model_files/
+

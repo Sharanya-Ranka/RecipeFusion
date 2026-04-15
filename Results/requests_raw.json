@@ -6,5 +6,57 @@
     {
         "cuisine1": "Japanese",
         "cuisine2": "Mexican"
+    },
+    {
+        "cuisine1": "Korean",
+        "cuisine2": "American"
+    },
+    {
+        "cuisine1": "Chinese",
+        "cuisine2": "Peruvian"
+    },
+    {
+        "cuisine1": "French",
+        "cuisine2": "Vietnamese"
+    },
+    {
+        "cuisine1": "Thai",
+        "cuisine2": "Spanish"
+    },
+    {
+        "cuisine1": "Lebanese",
+        "cuisine2": "Indian"
+    },
+    {
+        "cuisine1": "Moroccan",
+        "cuisine2": "Southern US"
+    },
+    {
+        "cuisine1": "Greek",
+        "cuisine2": "Japanese"
+    },
+    {
+        "cuisine1": "Jamaican",
+        "cuisine2": "Chinese"
+    },
+    {
+        "cuisine1": "Ethiopian",
+        "cuisine2": "Scandinavian"
+    },
+    {
+        "cuisine1": "Russian",
+        "cuisine2": "Caribbean"
+    },
+    {
+        "cuisine1": "German",
+        "cuisine2": "Polynesian"
+    },
+    {
+        "cuisine1": "West African",
+        "cuisine2": "British"
+    },
+    {
+        "cuisine1": "Mongolian",
+        "cuisine2": "Argentine"
     }
 ]

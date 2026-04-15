@@ -2,15 +2,106 @@
     {
         "cuisine1": "Indian",
         "cuisine2": "Italian",
-        "inference_id": "3dffc841-068f-453e-9701-4ea7bd805e8a",
-        "output_location": "s3://test-bucket-649768096657/async-requests/output/cee96c55-3e8f-4adf-8e36-7cd9b4b37829.out",
-        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/15cf88d9-9efe-493b-a152-d240e928006d.json"
+        "inference_id": "787fbcc3-fdf6-47bc-b683-45e50eb1aad5",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/b23141d6-8a56-4b82-bdf6-8065ddf9f732.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/db80e74e-916a-4fdb-aaec-c9ea064ad598.json"
     },
     {
         "cuisine1": "Japanese",
         "cuisine2": "Mexican",
-        "inference_id": "59ac5d88-643d-4b36-9934-ab5cf6007f5d",
-        "output_location": "s3://test-bucket-649768096657/async-requests/output/890d0ceb-095a-433d-9d20-42014747bbb4.out",
-        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/ccd790d0-1d9a-4aaa-a872-9631f4c20ab3.json"
+        "inference_id": "564eb7f9-2f60-495c-92d1-cb0e8ac632fb",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/7b5b6d69-c3df-43ef-b710-9d4273b6468f.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/ddde78ab-e8fc-4e7d-a39c-579ab669e08f.json"
+    },
+    {
+        "cuisine1": "Korean",
+        "cuisine2": "American",
+        "inference_id": "db3be7d4-cb15-4ce3-b4d7-beb85bc21821",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/daba045f-f144-4791-8684-53d9db26d224.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/d5bb1efb-b00b-44cd-91fb-333990879d09.json"
+    },
+    {
+        "cuisine1": "Chinese",
+        "cuisine2": "Peruvian",
+        "inference_id": "9497181d-5c4e-4de9-bece-ba0cead9b1a8",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/a0539c48-2af2-433f-b87f-ae025b34220b.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/975e6f6a-e940-4ea4-9d62-32d0f5e54918.json"
+    },
+    {
+        "cuisine1": "French",
+        "cuisine2": "Vietnamese",
+        "inference_id": "7c4da829-5ceb-44fe-8827-e17b2be8b207",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/4db0e180-1112-4ac6-8c07-c0b84cd15aba.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/a6f82faf-7f02-4b98-94c3-09d2a18d3f42.json"
+    },
+    {
+        "cuisine1": "Thai",
+        "cuisine2": "Spanish",
+        "inference_id": "35e2af27-b9da-4ee4-88f1-8327090db341",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/4019789f-a6df-402c-91fc-c8b9bc885c24.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/c3c3dbb4-0437-43dc-a4ba-d46ab524a2ca.json"
+    },
+    {
+        "cuisine1": "Lebanese",
+        "cuisine2": "Indian",
+        "inference_id": "6ce4bb31-c7bd-49aa-bac7-f2ade7964339",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/d41eb4a6-8507-414f-98ae-3f61475b4d42.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/1f5ae744-47ed-4a49-9170-e65b4f3b2a68.json"
+    },
+    {
+        "cuisine1": "Moroccan",
+        "cuisine2": "Southern US",
+        "inference_id": "aa60a6f8-2349-41d9-bff2-0056f025031f",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/82f2122a-72e1-4d51-8cc9-b0ed8114c2e6.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/2af17017-08a3-47a7-b57a-a1dd779e49b7.json"
+    },
+    {
+        "cuisine1": "Greek",
+        "cuisine2": "Japanese",
+        "inference_id": "d94ab0cc-3601-4c1e-a491-4f69346ff156",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/d24474b3-4318-4424-816d-2928f484132c.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/8d62d8b4-8634-4bdb-987e-1beb215a0ca9.json"
+    },
+    {
+        "cuisine1": "Jamaican",
+        "cuisine2": "Chinese",
+        "inference_id": "0a7becbe-2236-4729-b3cf-75aeb4a74e91",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/fa9f01b5-1d1e-47a3-a0ac-e5cabfbf7cd9.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/74771f23-1be9-4f64-a421-7eae84239333.json"
+    },
+    {
+        "cuisine1": "Ethiopian",
+        "cuisine2": "Scandinavian",
+        "inference_id": "936e1589-03cf-490d-93f8-90707cbbd87e",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/fff5a71e-73ac-4788-8b2f-2090c63d859d.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/bcc31eac-cdcc-4d76-a223-f05331d54763.json"
+    },
+    {
+        "cuisine1": "Russian",
+        "cuisine2": "Caribbean",
+        "inference_id": "4ea8d278-c65e-41bf-9eb3-8733e498543a",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/2cb82090-baa0-416b-881c-0cc3083d0d91.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/648b84b8-794b-4716-addf-1dfaaf1be8ff.json"
+    },
+    {
+        "cuisine1": "German",
+        "cuisine2": "Polynesian",
+        "inference_id": "f72ff4a0-0da3-48da-b4f3-1d8c7e6f599f",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/c2492e96-1367-4476-9a13-6227b1bd6ea0.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/228782e3-14d7-471a-a6ad-41b2cb6d3efc.json"
+    },
+    {
+        "cuisine1": "West African",
+        "cuisine2": "British",
+        "inference_id": "ee7103f2-8b7b-46ec-a7d5-dc2d3c31f04e",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/112a0b3b-ed2e-4fe4-a7ca-7ab0661f0a79.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/f1532312-3c5b-4f36-9efe-285767cd3d03.json"
+    },
+    {
+        "cuisine1": "Mongolian",
+        "cuisine2": "Argentine",
+        "inference_id": "53dd7652-c8c4-4c36-9890-ab856234731f",
+        "output_location": "s3://test-bucket-649768096657/async-requests/output/84a1e78d-cc53-4eda-b6cd-aaa460f80fe2.out",
+        "input_s3_location": "s3://test-bucket-649768096657/async-requests/input/2e3cc0e7-ef35-4b69-8d36-0e3dcdd4c74e.json"
     }
 ]
