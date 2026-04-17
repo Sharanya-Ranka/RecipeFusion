@@ -17,3 +17,9 @@ outputs/
 Presentation/
 model_files/
 
+*.jsonl
+*.log
+raw_fusion_results.txt
+
+Datav3/
+
