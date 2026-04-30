@@ -8,7 +8,8 @@ input_filename = "requests.json"
 output_filename = "fusion_results.json"
 
 HF_HUB_TOKEN = "HUB TOKEN HERE"
-HF_MODEL_ID = "HuggingfaceSharanya/qwen-recipe-mergedv8"
+# HF_MODEL_ID = "HuggingfaceSharanya/qwen-recipe-mergedv8"
+HF_MODEL_ID = "Qwen/Qwen3-4B-Instruct-2507"
 
 input_path = os.path.join(folder_path, input_filename)
 output_path = os.path.join(folder_path, output_filename)

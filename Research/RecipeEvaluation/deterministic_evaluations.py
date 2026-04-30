@@ -22,10 +22,7 @@ class RecipeOutputFormatValidator:
     RecipeB:
     <RecipeB>
     <RecipeJSONB>
-
-    Fusion Strategy:
-    <Fusion Strategy>
-
+    
     Fusion Explanation:
     <Fusion Explanation>
 

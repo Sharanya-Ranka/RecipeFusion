@@ -14,7 +14,9 @@ HF_MODEL_ID = "Qwen/Qwen3-4B-Instruct-2507"
 output_path = os.path.join(folder_path, output_filename)
 
 llm = LLM(
-    model=HF_MODEL_ID  # , hf_token=HF_HUB_TOKEN  # Or use True to use logged-in credentials
+    model=HF_MODEL_ID,
+    max_model_len=20000,
+    max_num_seqs=1,  # , hf_token=HF_HUB_TOKEN  # Or use True to use logged-in credentials
 )
 
 sampling_params = SamplingParams(

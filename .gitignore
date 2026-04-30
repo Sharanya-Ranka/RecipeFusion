@@ -21,5 +21,9 @@ model_files/
 *.log
 raw_fusion_results.txt
 
+*.csv
+*.xlsx
+*.png
+
 Datav3/
 
